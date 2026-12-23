@@ -3,7 +3,7 @@
 Application de banque en ligne en mode graphique, en Java, avec le **middleware RMI**
 (le serveur RMI traite chaque requête client dans un thread séparé : il est multi-threads).
 
-![Accueil client](docs/captures/03_home.png)
+![UstoPay : accueil client](docs/captures/02_accueil.png)
 
 **Projet universitaire** – module Systèmes d'Information Distribués (SID), Licence 3 Informatique,
 Ingénierie des Systèmes d'Information et du Logiciel (ISIL), USTO-MB, Oran.
@@ -13,6 +13,22 @@ Ingénierie des Systèmes d'Information et du Logiciel (ISIL), USTO-MB, Oran.
 **Technologies :** Java 11, Java RMI, Swing, TLS, HTML / CSS / JavaScript
 
 > Projet pédagogique : ce n'est pas une vraie banque, n'y mettez aucune donnée réelle.
+
+## Captures d'écran
+
+| Connexion | Mes cartes |
+|---|---|
+| ![Connexion](docs/captures/01_connexion.png) | ![Mes cartes](docs/captures/04_cartes.png) |
+
+| Mes comptes | Relevé de compte |
+|---|---|
+| ![Mes comptes](docs/captures/03_comptes.png) | ![Relevé](docs/captures/05_releve.png) |
+
+| Virement | Crédit |
+|---|---|
+| ![Virement](docs/captures/06_virement.png) | ![Crédit](docs/captures/08_credit.png) |
+
+Les comptes et les montants affichés sont fictifs.
 
 ## Lancer le projet
 
@@ -111,7 +127,7 @@ passerelle et les appels RMI sont les mêmes.
 | **Opérations au guichet** | Versement ou retrait par le banquier sur le compte d'un client, dans n'importe quelle devise. |
 | **Relevé PDF** | Page *Relevé* : filtres par devise et par période (mois en cours, mois précédent) et export **PDF** (en-tête de la banque, synthèse, tableau paginé) généré sans bibliothèque externe (`PdfWriter`). Aussi disponible pour le banquier. |
 
-![Tableau de bord banquier](docs/captures/b01_dashboard.png)
+![Tableau de bord banquier](docs/captures/09_banquier_tableau.png)
 
 ### Espace banquier (fonctionnalité supplémentaire)
 
@@ -153,7 +169,7 @@ confirmation uniquement pour l'action irréversible (virement, demande de crédi
 pendant la saisie, police système avec interlettrage adapté à la taille.
 Pour désactiver les animations : `java -Debanking.reducedMotion=true -cp out …`.
 
-Captures d'écran : dossier [`docs/captures`](docs/captures).
+
 
 ## Tests effectués
 
