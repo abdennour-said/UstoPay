@@ -1,0 +1,15 @@
+# Données et clés : jamais en ligne
+data/
+*.p12
+*.key
+*.cer
+*.dat
+*.dat.*
+# Fichiers compilés
+build/
+dist/
+out/
+sources.txt
+# Fichiers locaux
+nbproject/private/
+.DS_Store

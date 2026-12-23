@@ -1,0 +1,1085 @@
+# UstoPay : français (source)	anglais	arabe — {0}, {1}… sont des paramètres ; \n = retour à la ligne
+Chargement…	Loading…	جارٍ التحميل…
+Annuler	Cancel	إلغاء
+Fermer	Close	إغلاق
+Solde disponible	Available balance	الرصيد المتاح
+Solde {0}	Balance {0}	الرصيد {0}
+Solde	Balance	الرصيد
+De {0}	From {0}	من {0}
+Vers {0}	To {0}	إلى {0}
+Lu	Read	مقروءة
+Aujourd'hui	Today	اليوم
+Écrire un message…	Write a message…	اكتب رسالة…
+Aucun message. Écrivez le premier !	No messages yet. Write the first one!	لا توجد رسائل بعد. اكتب أول رسالة!
+Aucune opération pour le moment	No transactions yet	لا توجد عمليات حالياً
+Plafond {0} %	Limit {0} %	السقف {0} %
+N°	No.	رقم
+Échéance	Due date	الاستحقاق
+Mensualité	Monthly payment	القسط الشهري
+Intérêts	Interest	الفوائد
+Capital	Principal	رأس المال
+Restant dû	Outstanding	المتبقي
+État	Status	الحالة
+Échéancier du crédit n°{0}	Repayment schedule – loan #{0}	جدول سداد القرض رقم {0}
+{0} sur {1} mois, sans intérêts · accordé le {2}	{0} over {1} months, interest-free · granted on {2}	{0} على {1} شهراً، بدون فوائد · مُنح في {2}
+Échéances payées	Installments paid	الأقساط المدفوعة
+Déjà remboursé	Already repaid	المبلغ المسدَّد
+Capital restant	Remaining principal	رأس المال المتبقي
+Intérêts totaux	Total interest	إجمالي الفوائد
+{0} échéance(s) en retard : solde insuffisant au moment du prélèvement.	{0} late installment(s): insufficient balance at collection time.	أقساط متأخرة: {0} — رصيد غير كافٍ وقت الاقتطاع.
+Serveur injoignable. Vérifiez qu'il est démarré.	Server unreachable. Check that it is running.	تعذّر الوصول إلى الخادم. تأكّد من تشغيله.
+Erreur de communication avec le serveur.	Communication error with the server.	خطأ في الاتصال بالخادم.
+Erreur inconnue.	Unknown error.	خطأ غير معروف.
+Langue	Language	اللغة
+Apparence	Appearance	المظهر
+Couleur d'accent	Accent color	اللون المميِّز
+Vos choix sont enregistrés sur cet ordinateur et s'appliquent aussi à l'espace banquier.	Your choices are saved on this computer and also apply to the banker workspace.	تُحفَظ اختياراتك على هذا الجهاز وتنطبق أيضاً على فضاء المصرفي.
+Thème clair	Light theme	المظهر الفاتح
+Thème sombre	Dark theme	المظهر الداكن
+Clair	Light	فاتح
+Sombre	Dark	داكن
+Automatique	Automatic	تلقائي
+Bleu	Blue	أزرق
+Marine USTOMB	USTOMB navy	أزرق USTOMB
+Indigo	Indigo	نيلي
+Vert	Green	أخضر
+Rose	Pink	وردي
+Préférences	Preferences	الإعدادات
+Préférences (langue, thème)	Preferences (language, theme)	الإعدادات (اللغة، المظهر)
+USTOMB · Banque en ligne	USTOMB · Online banking	USTOMB · البنك الإلكتروني
+VOTRE BANQUE, PARTOUT	YOUR BANK, EVERYWHERE	بنكك في كل مكان
+Votre banque,	Your bank,	بنكك،
+à portée de clic.	one click away.	على بُعد نقرة.
+Solde, virements, change et crédit — en temps réel.	Balance, transfers, exchange and loans — in real time.	الرصيد والتحويلات والصرف والقروض — في الوقت الفعلي.
+Auj.	Today	اليوم
+Entrées	Money in	الوارد
+Sorties	Money out	الصادر
+{0} opérations	{0} transactions	{0} عمليات
+{0} opération	{0} transaction	{0} عملية
+Actif	Active	نشط
+Bloqué	Frozen	مجمَّد
+Clôturé	Closed	مغلق
+actif	active	نشط
+bloqué	frozen	مجمَّد
+clôturé	closed	مغلق
+Dinar algérien	Algerian dinar	الدينار الجزائري
+Euro	Euro	اليورو
+Dollar américain	US dollar	الدولار الأمريكي
+dinar algérien	Algerian dinar	بالدينار الجزائري
+euro	euro	باليورو
+dollar américain	US dollar	بالدولار الأمريكي
+Payée	Paid	مدفوعة
+En retard	Late	متأخرة
+À venir	Upcoming	قادمة
+Soldée	Settled	مسوّاة
+Terminé	Finished	منتهٍ
+Sans limite	No limit	بلا حدود
+{0} restant(s) sur {1}	{0} left of {1}	متبقٍّ {0} من {1}
+Ouverture du compte	Account opening	فتح الحساب
+Versement	Deposit	إيداع
+Retrait	Withdrawal	سحب
+Virement reçu	Transfer received	تحويل وارد
+Virement émis	Transfer sent	تحويل صادر
+Crédit accordé	Loan granted	قرض ممنوح
+Change de devises	Currency exchange	صرف العملات
+Échéance de crédit	Loan installment	قسط قرض
+Remboursement anticipé	Early repayment	سداد مسبق
+Versement au guichet	Counter deposit	إيداع في الشباك
+Retrait au guichet	Counter withdrawal	سحب من الشباك
+En attente	Pending	قيد الانتظار
+Validé	Approved	مقبول
+Refusé	Declined	مرفوض
+Titulaire	Account holder	صاحب الحساب
+Compte	Account	الحساب
+Compte courant	Current account	الحساب الجاري
+Compte en devise	Foreign currency account	حساب بالعملة الأجنبية
+Période : {0}	Period: {0}	الفترة: {0}
+Solde initial	Opening balance	الرصيد الافتتاحي
+Total crédits	Total credits	مجموع الدائن
+Total débits	Total debits	مجموع المدين
+Solde final	Closing balance	الرصيد الختامي
+{0} opération(s) depuis l'ouverture du compte	{0} transaction(s) since the account was opened	عدد العمليات منذ فتح الحساب: {0}
+{0} opération(s) du {1} au {2}	{0} transaction(s) from {1} to {2}	عدد العمليات من {1} إلى {2}: {0}
+Aucune opération sur la période.	No transactions in this period.	لا توجد عمليات خلال هذه الفترة.
+Totaux de la période	Period totals	مجاميع الفترة
+Date	Date	التاريخ
+Opération	Transaction	العملية
+Libellé	Description	البيان
+Débit	Debit	مدين
+Banque en ligne · Relevé de compte	Online banking · Account statement	البنك الإلكتروني · كشف الحساب
+RELEVÉ DE COMPTE	ACCOUNT STATEMENT	كشف الحساب
+Édité le {0}	Issued on {0}	صدر في {0}
+Document généré par l'application UstoPay (Java RMI). Montants en devise du compte.	Document generated by the UstoPay application (Java RMI). Amounts in the account currency.	وثيقة صادرة عن تطبيق UstoPay (Java RMI). المبالغ بعملة الحساب.
+Page {0} / {1}	Page {0} / {1}	صفحة {0} / {1}
+Relevé {0} – {1}	Statement {0} – {1}	كشف {0} – {1}
+depuis l'ouverture	since opening	منذ فتح الحساب
+Relevé du compte	Account statement	كشف الحساب
+Date d'édition	Issue date	تاريخ الإصدار
+Devise	Currency	العملة
+Période	Period	الفترة
+Date;Type;Libellé;Contrepartie;Montant;Solde après	Date;Type;Description;Counterparty;Amount;Balance after	التاريخ;النوع;البيان;الطرف الآخر;المبلغ;الرصيد بعد العملية
+Espace client	Client area	فضاء الزبون
+Accueil	Home	الرئيسية
+Mes comptes	My accounts	حساباتي
+Relevé de compte	Account statement	كشف الحساب
+Versement / Retrait	Deposit / Withdrawal	إيداع / سحب
+Virement	Transfer	تحويل
+Bénéficiaires	Beneficiaries	المستفيدون
+Taux de change	Exchange rates	أسعار الصرف
+Crédit	Loans	القروض
+Messagerie	Messages	الرسائل
+Profil	Profile	الملف الشخصي
+Session expirée, reconnectez-vous.	Session expired, please sign in again.	انتهت الجلسة، يرجى تسجيل الدخول من جديد.
+● Temps réel	● Real time	• الوقت الفعلي
+Notifications poussées par le serveur (rappel RMI)	Notifications pushed by the server (RMI callback)	إشعارات يرسلها الخادم (استدعاء RMI)
+○ Actualisation périodique	○ Periodic refresh	• تحديث دوري
+Rappel RMI impossible : {0}	RMI callback unavailable: {0}	تعذّر استدعاء RMI: {0}
+○ Connexion…	○ Connecting…	• جارٍ الاتصال…
+Se déconnecter	Sign out	تسجيل الخروج
+Votre compte est bloqué par la banque. Consultation possible, aucun mouvement d'argent autorisé. Contactez votre conseiller.	Your account has been frozen by the bank. You can still view it, but no money can be moved. Contact your advisor.	جمّد البنك حسابك. يمكنك الاطّلاع عليه، لكن لا يُسمح بأي حركة مالية. تواصل مع مستشارك.
+Votre compte est bloqué par la banque (motif : {0}). Consultation possible, aucun mouvement d'argent autorisé. Contactez votre conseiller.	Your account has been frozen by the bank (reason: {0}). You can still view it, but no money can be moved. Contact your advisor.	جمّد البنك حسابك (السبب: {0}). يمكنك الاطّلاع عليه، لكن لا يُسمح بأي حركة مالية. تواصل مع مستشارك.
+Se connecter	Sign in	تسجيل الدخول
+Ouvrir un compte	Open an account	فتح حساب
+Bon retour	Welcome back	مرحباً بعودتك
+Connectez-vous avec votre numéro de compte à 14 chiffres et votre mot de passe.	Sign in with your 14-digit account number and your password.	سجّل الدخول برقم حسابك المكوّن من 14 رقماً وكلمة المرور.
+Numéro de compte	Account number	رقم الحساب
+Mot de passe	Password	كلمة المرور
+Votre mot de passe	Your password	كلمة المرور الخاصة بك
+Serveur : {0}	Server: {0}	الخادم: {0}
+Le numéro doit comporter 14 chiffres.	The number must have 14 digits.	يجب أن يتكوّن الرقم من 14 رقماً.
+Saisissez votre mot de passe.	Enter your password.	أدخل كلمة المرور.
+Quelques informations suffisent. Un numéro de compte unique à 14 chiffres vous sera attribué immédiatement.	Just a few details. A unique 14-digit account number will be assigned to you right away.	بعض المعلومات تكفي. سيُمنح لك فوراً رقم حساب فريد من 14 رقماً.
+Prénom	First name	الاسم
+Nom	Last name	اللقب
+Obligatoire.	Required.	حقل إلزامي.
+Date de naissance	Date of birth	تاريخ الميلاد
+jj/mm/aaaa	dd/mm/yyyy	يوم/شهر/سنة
+Téléphone	Phone	الهاتف
+Numéro invalide.	Invalid number.	رقم غير صالح.
+E-mail	Email	البريد الإلكتروني
+nom@exemple.dz	name@example.dz	name@example.dz
+Adresse e-mail invalide.	Invalid email address.	عنوان بريد إلكتروني غير صالح.
+Adresse	Address	العنوان
+Rue, ville	Street, city	الشارع، المدينة
+Salaire mensuel net	Net monthly salary	صافي الراتب الشهري
+Utilisé pour évaluer vos demandes de crédit (mensualités ≤ 30 %).	Used to assess your loan applications (installments ≤ 30 %).	يُستعمل لتقييم طلبات القرض (الأقساط ≤ 30 %).
+6 caractères minimum	6 characters minimum	6 أحرف على الأقل
+6 caractères minimum.	6 characters minimum.	6 أحرف على الأقل.
+Au moins 6 caractères, avec une lettre et un chiffre.	At least 6 characters, with a letter and a digit.	6 أحرف على الأقل، تتضمن حرفاً ورقماً.
+Confirmer le mot de passe	Confirm password	تأكيد كلمة المرور
+Retapez-le	Type it again	أعد كتابتها
+Les mots de passe ne correspondent pas.	Passwords do not match.	كلمتا المرور غير متطابقتين.
+Ouvrir mon compte	Open my account	فتح حسابي
+Veuillez corriger les champs signalés.	Please fix the highlighted fields.	يرجى تصحيح الحقول المشار إليها.
+Bienvenue, {0} !	Welcome, {0}!	مرحباً، {0}!
+Votre compte est ouvert. Notez votre numéro de compte : il vous servira d'identifiant.	Your account is open. Write down your account number: it is your sign-in ID.	تم فتح حسابك. احتفظ برقم حسابك: ستستعمله لتسجيل الدخول.
+Copier	Copy	نسخ
+Copié ✓	Copied ✓	تم النسخ ✓
+Format attendu : jj/mm/aaaa.	Expected format: dd/mm/yyyy.	الصيغة المطلوبة: يوم/شهر/سنة.
+Date invalide.	Invalid date.	تاريخ غير صالح.
+Il faut avoir au moins 18 ans.	You must be at least 18.	يجب أن يكون عمرك 18 سنة على الأقل.
+Bonsoir, {0}	Good evening, {0}	مساء الخير، {0}
+Bonjour, {0}	Hello, {0}	صباح الخير، {0}
+Voici l'état de votre compte.	Here is your account at a glance.	إليك نظرة عامة على حسابك.
+Comptes devises : {0} · {1}	Currency accounts: {0} · {1}	حسابات العملات: {0} · {1}
+Actions rapides	Quick actions	إجراءات سريعة
+Client depuis le {0}	Customer since {0}	زبون منذ {0}
+Tout voir	See all	عرض الكل
+Dernières opérations	Recent transactions	آخر العمليات
+Convertir	Convert	تحويل العملة
+Taux du jour	Today's rates	أسعار اليوم
+14 chiffres	14 digits	14 رقماً
+{0} chiffre(s) restant(s)	{0} digit(s) left	أرقام متبقية: {0}
+Un numéro de compte comporte exactement 14 chiffres.	An account number has exactly 14 digits.	يتكوّن رقم الحساب من 14 رقماً بالضبط.
+C'est votre propre compte.	This is your own account.	هذا حسابك أنت.
+Vérification…	Checking…	جارٍ التحقق…
+Titulaire : {0}	Account holder: {0}	صاحب الحساب: {0}
+Dinars	Dinars	الدينار
+Euros	Euros	اليورو
+Dollars	Dollars	الدولار
+Inverser	Swap	تبديل
+Montant à changer	Amount to exchange	المبلغ المراد صرفه
+Changer	Exchange	صرف
+Choisissez deux devises différentes.	Choose two different currencies.	اختر عملتين مختلفتين.
+Montant invalide · {0}	Invalid amount · {0}	مبلغ غير صالح · {0}
+Disponible : {0}	Available: {0}	المتاح: {0}
+Solde {0} insuffisant : {1} disponibles.	Insufficient {0} balance: {1} available.	رصيد {0} غير كافٍ: المتاح {1}.
+Vous recevrez sur votre compte {0} · {1}	You will receive it in your {0} account · {1}	ستتلقى المبلغ في حسابك بعملة {0} · {1}
+Confirmer le change	Confirm the exchange	تأكيد عملية الصرف
+Débit de {0} sur votre compte {1}.\nCrédit d'environ {2} sur votre compte {3}.\n\nLe montant exact est calculé par le serveur au cours en vigueur.	{0} will be debited from your {1} account.\nAbout {2} will be credited to your {3} account.\n\nThe exact amount is calculated by the server at the current rate.	سيُخصم {0} من حسابك {1}.\nوسيُضاف قرابة {2} إلى حسابك {3}.\n\nيحسب الخادم المبلغ الدقيق بالسعر الساري.
+Changer {0}	Exchange {0}	صرف {0}
+Change effectué : {0}	Exchange completed: {0}	تمت عملية الصرف: {0}
+Depuis le compte	From account	من الحساب
+Vers le compte	To account	إلى الحساب
+Compte courant en dinars et comptes en devises (euro, dollar).	Current account in dinars and foreign currency accounts (euro, dollar).	الحساب الجاري بالدينار وحسابات العملات الأجنبية (اليورو، الدولار).
+Change entre mes comptes	Exchange between my accounts	الصرف بين حساباتي
+Vous recevrez	You will receive	ستتلقى
+Opérations par compte	Transactions by account	العمليات حسب الحساب
+Compte en euros	Euro account	حساب اليورو
+Compte en dollars	Dollar account	حساب الدولار
+Compte n° {0}	Account no. {0}	الحساب رقم {0}
+≈ {0} au cours d'achat	≈ {0} at the buying rate	≈ {0} بسعر الشراء
+Aucune opération sur ce compte	No transactions on this account	لا توجد عمليات على هذا الحساب
+Saisissez le numéro du compte à enregistrer.	Enter the account number to save.	أدخل رقم الحساب المراد حفظه.
+Nom du bénéficiaire (facultatif)	Beneficiary name (optional)	اسم المستفيد (اختياري)
+Ex. : Loyer, Maman, Sara	E.g. Rent, Mum, Sara	مثال: الإيجار، أمي، سارة
+Enregistrer le bénéficiaire	Save beneficiary	حفظ المستفيد
+Numéro non vérifié.	Number not verified.	لم يتم التحقق من الرقم.
+{0} ajouté à vos bénéficiaires	{0} added to your beneficiaries	تمت إضافة {0} إلى المستفيدين
+Compte bénéficiaire	Beneficiary account	حساب المستفيد
+Choisissez un bénéficiaire ci-dessus ou saisissez un numéro.	Pick a beneficiary above or enter a number.	اختر مستفيداً أعلاه أو أدخل رقماً.
+Montant mensuel	Monthly amount	المبلغ الشهري
+Motif	Reason	السبب
+Motif : {0}	Reason: {0}	السبب: {0}
+Ex. : loyer	E.g. rent	مثال: الإيجار
+Le 1er du mois prochain	1st of next month	أول الشهر القادم
+3 mois	3 months	3 أشهر
+6 mois	6 months	6 أشهر
+12 mois	12 months	12 شهراً
+Programmer le virement	Schedule the transfer	جدولة التحويل
+Bénéficiaire non vérifié.	Beneficiary not verified.	لم يتم التحقق من المستفيد.
+Montant invalide.	Invalid amount.	مبلغ غير صالح.
+Programmer un virement permanent	Schedule a standing order	جدولة تحويل دائم
+{0} chaque mois vers {1} (compte {2}).\nPremière exécution : {3}.\n{4}	{0} every month to {1} (account {2}).\nFirst run: {3}.\n{4}	{0} كل شهر إلى {1} (الحساب {2}).\nالتنفيذ الأول: {3}.\n{4}
+{0} (immédiatement)	{0} (immediately)	{0} (فوراً)
+Sans limite de durée, annulable à tout moment.	No end date, can be cancelled at any time.	بلا مدة محددة، ويمكن إلغاؤه في أي وقت.
+{0} virements au total.	{0} transfers in total.	{0} تحويلات في المجموع.
+Programmer	Schedule	جدولة
+Virement permanent programmé · {0}	Standing order scheduled · {0}	تمت جدولة التحويل الدائم · {0}
+prochain le {0}	next on {0}	التالي في {0}
+Vos bénéficiaires et vos virements mensuels automatiques.	Your beneficiaries and automatic monthly transfers.	المستفيدون والتحويلات الشهرية التلقائية.
+Mes bénéficiaires	My beneficiaries	المستفيدون
+Ajouter un bénéficiaire	Add a beneficiary	إضافة مستفيد
+Virements permanents	Standing orders	التحويلات الدائمة
+Nouveau virement permanent	New standing order	تحويل دائم جديد
+Première exécution	First run	التنفيذ الأول
+Durée	Duration	المدة
+Le serveur exécute les virements permanents automatiquement chaque mois, à la date prévue.	The server runs standing orders automatically every month on the scheduled date.	ينفّذ الخادم التحويلات الدائمة تلقائياً كل شهر في التاريخ المحدد.
+Aucun bénéficiaire enregistré	No saved beneficiaries	لا يوجد مستفيدون محفوظون
+Astuce : enregistrez un bénéficiaire pour le choisir ici en un clic.	Tip: save a beneficiary to pick it here in one click.	نصيحة: احفظ مستفيداً لتختاره هنا بنقرة واحدة.
+Virer	Send	تحويل
+Supprimer	Delete	حذف
+Supprimer {0} ?	Delete {0}?	حذف {0}؟
+Le bénéficiaire sera retiré de votre liste. Les virements permanents déjà programmés ne sont pas annulés.	The beneficiary will be removed from your list. Standing orders already scheduled are not cancelled.	سيُحذف المستفيد من قائمتك. لا تُلغى التحويلات الدائمة المجدولة مسبقاً.
+{0} supprimé	{0} deleted	تم حذف {0}
+Aucun virement permanent	No standing orders	لا توجد تحويلات دائمة
+{0} par mois · prochain le {1} · {2}	{0} per month · next on {1} · {2}	{0} شهرياً · التالي في {1} · {2}
+{0} par mois · {1}	{0} per month · {1}	{0} شهرياً · {1}
+Virement permanent → {0}	Standing order → {0}	تحويل دائم ← {0}
+Annuler ce virement permanent ?	Cancel this standing order?	إلغاء هذا التحويل الدائم؟
+{0} : {1} par mois vers {2}.\nLes virements déjà exécutés ne sont pas remboursés.	{0}: {1} per month to {2}.\nTransfers already made are not refunded.	{0}: {1} شهرياً إلى {2}.\nلا تُسترجع التحويلات المنفّذة.
+Arrêter les virements	Stop the transfers	إيقاف التحويلات
+Virement permanent annulé	Standing order cancelled	تم إلغاء التحويل الدائم
+Virement permanent	Standing order	تحويل دائم
+Exécuté le {0}	Executed on {0}	نُفّذ في {0}
+Échec le {0} : {1}	Failed on {0}: {1}	فشل في {0}: {1}
+Annulé le {0}	Cancelled on {0}	أُلغي في {0}
+Arrêté : compte clôturé	Stopped: account closed	متوقف: الحساب مغلق
+Montant	Amount	المبلغ
+Libellé (facultatif)	Description (optional)	البيان (اختياري)
+Ex. : épargne du mois	E.g. monthly savings	مثال: ادخار الشهر
+Verser	Deposit	إيداع
+Retirer	Withdraw	سحب
+Demander la validation	Request approval	طلب الموافقة
+Solde actuel : {0}	Current balance: {0}	الرصيد الحالي: {0}
+Saisissez un montant valide (deux décimales max).	Enter a valid amount (two decimals max).	أدخل مبلغاً صالحاً (رقمان عشريان كحد أقصى).
+Solde insuffisant : {0} disponibles.	Insufficient balance: {0} available.	رصيد غير كافٍ: المتاح {0}.
+Au-delà de {0}, le retrait est validé par votre conseiller.	Above {0}, the withdrawal must be approved by your advisor.	فوق {0}، يجب أن يوافق مستشارك على السحب.
+Nouveau solde : {0}	New balance: {0}	الرصيد الجديد: {0}
+Compte bloqué : opération impossible.	Account frozen: operation not allowed.	الحساب مجمَّد: العملية غير ممكنة.
+Demande de retrait envoyée à votre conseiller	Withdrawal request sent to your advisor	أُرسل طلب السحب إلى مستشارك
+Retrait de {0} effectué	Withdrawal of {0} completed	تم سحب {0}
+Versement de {0} effectué	Deposit of {0} completed	تم إيداع {0}
+Alimentez ou retirez de l'argent de votre compte.	Add money to your account or withdraw it.	أودِع أموالاً في حسابك أو اسحبها.
+Retraits soumis à validation	Withdrawals awaiting approval	عمليات سحب تنتظر الموافقة
+Demandé le {0} · {1}	Requested on {0} · {1}	طُلب في {0} · {1}
+{0} · traité le {1}	{0} · processed on {1}	{0} · عولج في {1}
+Saisissez le numéro du compte à créditer.	Enter the account number to credit.	أدخل رقم الحساب المراد تحويل المبلغ إليه.
+Ex. : loyer de décembre	E.g. December rent	مثال: إيجار ديسمبر
+Continuer	Continue	متابعة
+Bénéficiaire : {0}	Beneficiary: {0}	المستفيد: {0}
+Solde après virement : {0}	Balance after transfer: {0}	الرصيد بعد التحويل: {0}
+Enregistrer un bénéficiaire	Save a beneficiary	حفظ مستفيد
+Gérer	Manage	إدارة
+Compte bloqué : virement impossible.	Account frozen: transfer not allowed.	الحساب مجمَّد: التحويل غير ممكن.
+Solde insuffisant.	Insufficient balance.	رصيد غير كافٍ.
+Confirmer le virement	Confirm the transfer	تأكيد التحويل
+Vous allez virer {0} à {1} (compte {2}).{3}\n\nUn virement exécuté ne peut pas être annulé.	You are about to send {0} to {1} (account {2}).{3}\n\nA completed transfer cannot be cancelled.	ستحوّل {0} إلى {1} (الحساب {2}).{3}\n\nلا يمكن إلغاء التحويل بعد تنفيذه.
+Virer {0}	Send {0}	تحويل {0}
+Virement de {0} envoyé à {1}	Transfer of {0} sent to {1}	تم تحويل {0} إلى {1}
+Transférez de l'argent vers un autre compte UstoPay.	Send money to another UstoPay account.	حوّل أموالاً إلى حساب UstoPay آخر.
+Bénéficiaire	Beneficiary	المستفيد
+Les mensualités sont prélevées automatiquement chaque mois par le serveur, à la date anniversaire du crédit.	Installments are collected automatically every month by the server, on the loan's anniversary date.	يقتطع الخادم الأقساط تلقائياً كل شهر في تاريخ ذكرى القرض.
+Montant souhaité	Desired amount	المبلغ المطلوب
+1 an	1 year	سنة
+2 ans	2 years	سنتان
+3 ans	3 years	3 سنوات
+5 ans	5 years	5 سنوات
+10 ans	10 years	10 سنوات
+20 ans	20 years	20 سنة
+{0} ans	{0} years	{0} سنة
+Saisissez un montant pour lancer la simulation.	Enter an amount to start the simulation.	أدخل مبلغاً لبدء المحاكاة.
+Demander ce crédit	Apply for this loan	طلب هذا القرض
+Votre âge	Your age	عمرك
+Salaire mensuel	Monthly salary	الراتب الشهري
+Plafond mensualités (30 %)	Installment cap (30 %)	سقف الأقساط (30 %)
+Mensualités : {0} % du salaire	Installments: {0} % of salary	الأقساط: {0} % من الراتب
+Mensualités : {0} % du salaire (dont crédits en cours : {1})	Installments: {0} % of salary (including current loans: {1})	الأقساط: {0} % من الراتب (منها قروض جارية: {1})
+Aucun salaire déclaré.	No salary declared.	لم يُصرَّح بأي راتب.
+Éligible. {0}	Eligible. {0}	مؤهَّل. {0}
+Confirmer la demande	Confirm the application	تأكيد الطلب
+Financement Qard Hassan de {0} sur {1} mois, sans intérêts.\nMensualité : {2} · Total à rembourser : {3}.\n\nSi la demande est acceptée, le montant est versé immédiatement sur votre compte.	Qard Hassan financing of {0} over {1} months, interest-free.\nMonthly payment: {2} · Total to repay: {3}.\n\nIf the application is accepted, the amount is paid into your account immediately.	تمويل قرض حسن بقيمة {0} على {1} شهراً، بدون فوائد.\nالقسط الشهري: {2} · المبلغ الإجمالي للسداد: {3}.\n\nإذا قُبل الطلب، يُضاف المبلغ إلى حسابك فوراً.
+Envoyer la demande	Send application	إرسال الطلب
+Crédit accordé : {0} versés sur votre compte	Loan granted: {0} paid into your account	تم منح القرض: أُضيف {0} إلى حسابك
+Demande refusée : {0}	Application declined: {0}	الطلب مرفوض: {0}
+Simulation	Simulation	المحاكاة
+Taux annuel	Annual rate	المعدل السنوي
+Coût du crédit	Cost of the loan	تكلفة القرض
+Montant maximum	Maximum amount	الحد الأقصى للمبلغ
+Financement islamique sans intérêts (Qard Hassan), réponse immédiate.	Interest-free Islamic financing (Qard Hassan), immediate answer.	تمويل إسلامي بدون فوائد (قرض حسن)، ردّ فوري.
+Votre projet	Your project	مشروعك
+Mes crédits et demandes	My loans and applications	قروضي وطلباتي
+Règles : client âgé d'au moins 18 ans, crédit remboursé avant 70 ans, total des mensualités ≤ 30 % du salaire. Qard Hassan : aucun intérêt, vous remboursez exactement le montant emprunté.	Rules: customer aged 18 or over, loan repaid before age 70, total installments ≤ 30 % of salary. Qard Hassan: no interest, you repay exactly the amount borrowed.	الشروط: عمر الزبون 18 سنة على الأقل، سداد القرض قبل سن 70، مجموع الأقساط ≤ 30 % من الراتب. قرض حسن: بدون أي فوائد، تسدّد المبلغ المقترض فقط.
+Aucune demande de crédit	No loan applications	لا توجد طلبات قروض
+Crédit n°{0} · {1} · {2} mois	Loan #{0} · {1} · {2} months	القرض رقم {0} · {1} · {2} شهراً
+{0} · {1} ans · salaire {2} · mensualité {3}	{0} · age {1} · salary {2} · monthly {3}	{0} · العمر {1} · الراتب {2} · القسط {3}
+{0} · {1} ans · salaire {2}	{0} · age {1} · salary {2}	{0} · العمر {1} · الراتب {2}
+Remboursé	Repaid	مسدَّد
+Remboursé par anticipation le {0}	Repaid early on {0}	سُدّد مسبقاً في {0}
+Remboursé le {0}	Repaid on {0}	سُدّد في {0}
+Remboursé par anticipation	Repaid early	سُدّد مسبقاً
+{0}/{1} échéances payées · capital restant dû {2} · prochaine échéance le {3}	{0}/{1} installments paid · outstanding principal {2} · next installment on {3}	الأقساط المدفوعة {0}/{1} · رأس المال المتبقي {2} · القسط التالي في {3}
+Échéancier	Schedule	جدول السداد
+Rembourser par anticipation	Repay early	سداد مسبق
+En cours	Ongoing	جارٍ
+Crédit n°{0} : le capital restant dû, {1}, sera débité de votre compte (solde actuel : {2}).\n\nLes échéances restantes sont annulées.	Loan #{0}: the outstanding principal, {1}, will be debited from your account (current balance: {2}).\n\nThe remaining installments are cancelled.	القرض رقم {0}: سيُخصم رأس المال المتبقي، {1}، من حسابك (الرصيد الحالي: {2}).\n\nتُلغى الأقساط المتبقية.
+Rembourser {0}	Repay {0}	سداد {0}
+Crédit n°{0} entièrement remboursé	Loan #{0} fully repaid	تم سداد القرض رقم {0} بالكامل
+Échangez avec votre conseiller bancaire.	Chat with your bank advisor.	تواصل مع مستشارك المصرفي.
+Informations personnelles	Personal information	المعلومات الشخصية
+Client depuis	Customer since	زبون منذ
+{0} ({1} ans)	{0} ({1} years old)	{0} ({1} سنة)
+Enregistrer	Save	حفظ
+Profil mis à jour	Profile updated	تم تحديث الملف الشخصي
+Mot de passe actuel	Current password	كلمة المرور الحالية
+Nouveau mot de passe	New password	كلمة المرور الجديدة
+6 caractères, lettre + chiffre	6 characters, letter + digit	6 أحرف، حرف + رقم
+Confirmer	Confirm	تأكيد
+Changer le mot de passe	Change password	تغيير كلمة المرور
+Mot de passe modifié	Password changed	تم تغيير كلمة المرور
+Vos informations et la sécurité de votre compte.	Your details and account security.	معلوماتك وأمان حسابك.
+Coordonnées	Contact details	معلومات الاتصال
+Sécurité	Security	الأمان
+De	From	من
+Vers	To	إلى
+Cours de la banque, en dinars algériens.	Bank rates, in Algerian dinars.	أسعار البنك بالدينار الجزائري.
+Convertisseur	Converter	المحوِّل
+Mis à jour le {0} · Achat : la banque vous achète la devise · Vente : la banque vous la vend.	Updated on {0} · Buy: the bank buys the currency from you · Sell: the bank sells it to you.	حُدّث في {0} · الشراء: البنك يشتري منك العملة · البيع: البنك يبيعها لك.
+1 {0} en DZD	1 {0} in DZD	1 {0} بالدينار
+Achat	Buy	الشراء
+Vente	Sell	البيع
+Saisissez un montant valide.	Enter a valid amount.	أدخل مبلغاً صالحاً.
+Tout	All	الكل
+Ce mois	This month	هذا الشهر
+Mois dernier	Last month	الشهر الماضي
+Relevé PDF	PDF statement	كشف PDF
+Exporter pour Excel	Export for Excel	تصدير إلى Excel
+Opérations	Transactions	العمليات
+Relevé exporté : {0}	Statement exported: {0}	تم تصدير الكشف: {0}
+Export impossible : {0}	Export failed: {0}	تعذّر التصدير: {0}
+Relevé PDF enregistré : {0}	PDF statement saved: {0}	تم حفظ كشف PDF: {0}
+Relevé PDF enregistré	PDF statement saved	تم حفظ كشف PDF
+Données manquantes.	Missing data.	بيانات ناقصة.
+Le nom et le prénom sont obligatoires.	First and last name are required.	الاسم واللقب إلزاميان.
+La date de naissance est obligatoire.	Date of birth is required.	تاريخ الميلاد إلزامي.
+Date de naissance invalide.	Invalid date of birth.	تاريخ ميلاد غير صالح.
+Il faut avoir au moins 18 ans pour ouvrir un compte.	You must be at least 18 to open an account.	يجب أن يكون عمرك 18 سنة على الأقل لفتح حساب.
+Numéro de téléphone invalide.	Invalid phone number.	رقم هاتف غير صالح.
+Salaire invalide.	Invalid salary.	راتب غير صالح.
+Ouverture du compte en ligne	Online account opening	فتح الحساب عبر الإنترنت
+Bienvenue {0} ! Je suis votre conseiller. Écrivez-moi ici pour toute question sur votre compte.	Welcome {0}! I am your advisor. Write to me here with any question about your account.	مرحباً {0}! أنا مستشارك. راسلني هنا لأي سؤال يخص حسابك.
+Nouveau client	New customer	زبون جديد
+{0} vient d'ouvrir un compte en ligne.	{0} has just opened an account online.	فتح {0} للتو حساباً عبر الإنترنت.
+Numéro de compte ou mot de passe incorrect.	Incorrect account number or password.	رقم الحساب أو كلمة المرور غير صحيحة.
+Ce compte a été clôturé par la banque.	This account has been closed by the bank.	أغلق البنك هذا الحساب.
+Ce compte a été clôturé par la banque (motif : {0}).	This account has been closed by the bank (reason: {0}).	أغلق البنك هذا الحساب (السبب: {0}).
+Trop de tentatives. Réessayez dans {0} s.	Too many attempts. Try again in {0} s.	محاولات كثيرة. أعد المحاولة بعد {0} ثانية.
+Le mot de passe actuel est incorrect.	The current password is incorrect.	كلمة المرور الحالية غير صحيحة.
+Un retrait de plus de {0} doit être validé par le banquier.	A withdrawal above {0} must be approved by the banker.	يجب أن يوافق المصرفي على أي سحب يفوق {0}.
+Solde insuffisant. Disponible : {0}.	Insufficient balance. Available: {0}.	رصيد غير كافٍ. المتاح: {0}.
+Aucun compte ne porte ce numéro.	No account has this number.	لا يوجد حساب بهذا الرقم.
+Ce compte est clôturé.	This account is closed.	هذا الحساب مغلق.
+Le compte bénéficiaire {0} n'existe pas.	Beneficiary account {0} does not exist.	حساب المستفيد {0} غير موجود.
+Vous ne pouvez pas faire un virement vers votre propre compte.	You cannot transfer to your own account.	لا يمكنك التحويل إلى حسابك الخاص.
+Le compte bénéficiaire est clôturé.	The beneficiary account is closed.	حساب المستفيد مغلق.
+{0} de {1} · {2}	{0} from {1} · {2}	{0} من {1} · {2}
+La durée doit être comprise entre {0} et {1} mois.	The duration must be between {0} and {1} months.	يجب أن تكون المدة بين {0} و{1} شهراً.
+Vous devez avoir au moins {0} ans.	You must be at least {0}.	يجب أن يكون عمرك {0} سنة على الأقل.
+À {0} ans, le crédit doit être remboursé avant {1} ans : durée maximale {2} mois.	At {0}, the loan must be repaid before age {1}: maximum duration {2} months.	في سن {0}، يجب سداد القرض قبل سن {1}: المدة القصوى {2} شهراً.
+À {0} ans, le crédit doit être remboursé avant {1} ans.	At {0}, the loan must be repaid before age {1}.	في سن {0}، يجب سداد القرض قبل سن {1}.
+Un salaire mensuel est nécessaire pour obtenir un crédit.	A monthly salary is required to get a loan.	يلزم راتب شهري للحصول على قرض.
+Le montant minimum est de {0}.	The minimum amount is {0}.	الحد الأدنى للمبلغ هو {0}.
+La mensualité ({0}) dépasse 30 % de votre salaire avec vos crédits en cours. Montant maximum sur {1} mois : {2}.	The monthly payment ({0}) exceeds 30 % of your salary with your current loans. Maximum amount over {1} months: {2}.	القسط الشهري ({0}) يتجاوز 30 % من راتبك مع قروضك الجارية. الحد الأقصى على {1} شهراً: {2}.
+La mensualité ({0}) dépasse 30 % de votre salaire. Montant maximum sur {1} mois : {2}.	The monthly payment ({0}) exceeds 30 % of your salary. Maximum amount over {1} months: {2}.	القسط الشهري ({0}) يتجاوز 30 % من راتبك. الحد الأقصى على {1} شهراً: {2}.
+Mensualité de {0}, soit {1} % de votre salaire.	Monthly payment of {0}, i.e. {1} % of your salary.	قسط شهري قدره {0}، أي {1} % من راتبك.
+Crédit accordé. {0}	Loan granted. {0}	تم منح القرض. {0}
+Crédit n°{0} – {1} mois, sans intérêts	Loan #{0} – {1} months, interest-free	القرض رقم {0} – {1} شهراً، بدون فوائد
+Message vide.	Empty message.	رسالة فارغة.
+Message trop long (2000 caractères max).	Message too long (2000 characters max).	الرسالة طويلة جداً (2000 حرف كحد أقصى).
+Message de {0}	Message from {0}	رسالة من {0}
+Mot de passe banquier incorrect.	Incorrect banker password.	كلمة مرور المصرفي غير صحيحة.
+Compte inconnu.	Unknown account.	حساب غير معروف.
+Nouveau message de votre conseiller	New message from your advisor	رسالة جديدة من مستشارك
+Devise invalide.	Invalid currency.	عملة غير صالحة.
+Les taux doivent être positifs.	Rates must be positive.	يجب أن تكون الأسعار موجبة.
+Le taux d'achat doit être inférieur ou égal au taux de vente.	The buying rate must be lower than or equal to the selling rate.	يجب أن يكون سعر الشراء أقل من سعر البيع أو مساوياً له.
+Taux de change mis à jour	Exchange rates updated	تم تحديث أسعار الصرف
+1 {0} : achat {1} DA · vente {2} DA	1 {0}: buy {1} DA · sell {2} DA	1 {0}: شراء {1} DA · بيع {2} DA
+Abonné invalide.	Invalid subscriber.	مشترك غير صالح.
+Solde {0} insuffisant. Disponible : {1}.	Insufficient {0} balance. Available: {1}.	رصيد {0} غير كافٍ. المتاح: {1}.
+Montant trop faible pour être converti.	Amount too small to convert.	المبلغ صغير جداً لتحويله.
+Ce bénéficiaire est déjà enregistré ({0}).	This beneficiary is already saved ({0}).	هذا المستفيد محفوظ مسبقاً ({0}).
+50 bénéficiaires maximum.	50 beneficiaries maximum.	50 مستفيداً كحد أقصى.
+Bénéficiaire introuvable.	Beneficiary not found.	المستفيد غير موجود.
+La date de première exécution doit être aujourd'hui ou plus tard.	The first run date must be today or later.	يجب أن يكون تاريخ التنفيذ الأول اليوم أو بعده.
+La première exécution doit avoir lieu dans l'année.	The first run must take place within a year.	يجب أن يتم التنفيذ الأول خلال سنة.
+Nombre d'échéances invalide (0 à 120).	Invalid number of payments (0 to 120).	عدد غير صالح من الدفعات (0 إلى 120).
+Vous ne pouvez pas programmer un virement vers votre propre compte.	You cannot schedule a transfer to your own account.	لا يمكنك جدولة تحويل إلى حسابك الخاص.
+Ce virement permanent est déjà terminé.	This standing order has already ended.	هذا التحويل الدائم منتهٍ مسبقاً.
+Virement permanent introuvable.	Standing order not found.	التحويل الدائم غير موجود.
+Compte émetteur clôturé.	Sending account closed.	الحساب المُرسِل مغلق.
+Compte bloqué par la banque.	Account frozen by the bank.	الحساب مجمَّد من قِبل البنك.
+{0} (virement permanent)	{0} (standing order)	{0} (تحويل دائم)
+Virement permanent exécuté	Standing order executed	تم تنفيذ التحويل الدائم
+{0} envoyés à {1} · {2}	{0} sent to {1} · {2}	أُرسل {0} إلى {1} · {2}
+Virement permanent non exécuté	Standing order not executed	لم يُنفَّذ التحويل الدائم
+Ce crédit n'est pas en cours de remboursement.	This loan is not being repaid.	هذا القرض ليس قيد السداد.
+Solde insuffisant : il faut {0} pour solder ce crédit.	Insufficient balance: {0} is needed to pay off this loan.	رصيد غير كافٍ: يلزم {0} لتسوية هذا القرض.
+Remboursement anticipé du crédit n°{0}	Early repayment of loan #{0}	سداد مسبق للقرض رقم {0}
+Cette demande a été refusée : pas d'échéancier.	This application was declined: no schedule.	رُفض هذا الطلب: لا يوجد جدول سداد.
+Crédit introuvable.	Loan not found.	القرض غير موجود.
+Une demande de retrait est déjà en attente de validation.	A withdrawal request is already awaiting approval.	يوجد طلب سحب ينتظر الموافقة.
+Retrait à valider	Withdrawal to approve	سحب ينتظر الموافقة
+{0} demande un retrait de {1}.	{0} requests a withdrawal of {1}.	يطلب {0} سحب {1}.
+Demande introuvable.	Request not found.	الطلب غير موجود.
+Cette demande a déjà été traitée.	This request has already been processed.	عولج هذا الطلب مسبقاً.
+Le compte n'existe plus.	The account no longer exists.	الحساب لم يعد موجوداً.
+Solde du client insuffisant ({0}) : refusez la demande.	Customer balance insufficient ({0}): decline the request.	رصيد الزبون غير كافٍ ({0}): ارفض الطلب.
+{0} (validé par le banquier)	{0} (approved by the banker)	{0} (بموافقة المصرفي)
+Retrait validé	Withdrawal approved	تمت الموافقة على السحب
+Retrait refusé	Withdrawal declined	رُفض السحب
+Votre retrait de {0} a été validé et débité.	Your withdrawal of {0} has been approved and debited.	تمت الموافقة على سحب {0} وخصمه.
+Votre retrait de {0} a été refusé.	Your withdrawal of {0} has been declined.	رُفض سحب {0}.
+Votre retrait de {0} a été validé et débité. {1}	Your withdrawal of {0} has been approved and debited. {1}	تمت الموافقة على سحب {0} وخصمه. {1}
+Votre retrait de {0} a été refusé. {1}	Your withdrawal of {0} has been declined. {1}	رُفض سحب {0}. {1}
+Solde {0} insuffisant : {1}.	Insufficient {0} balance: {1}.	رصيد {0} غير كافٍ: {1}.
+Statut invalide.	Invalid status.	حالة غير صالحة.
+Un compte clôturé ne peut plus être modifié.	A closed account can no longer be changed.	لا يمكن تعديل حساب مغلق.
+Le compte est déjà « {0} ».	The account is already “{0}”.	الحساب «{0}» مسبقاً.
+Les soldes doivent être nuls avant la clôture : faites un retrait au guichet.	Balances must be zero before closing: make a counter withdrawal.	يجب أن تكون الأرصدة صفراً قبل الإغلاق: قم بسحب من الشباك.
+Le client a un crédit en cours (n°{0}).	The customer has an ongoing loan (#{0}).	لدى الزبون قرض جارٍ (رقم {0}).
+Votre compte a été bloqué par la banque. Contactez votre conseiller.	Your account has been frozen by the bank. Contact your advisor.	جمّد البنك حسابك. تواصل مع مستشارك.
+Votre compte a été bloqué par la banque (motif : {0}). Contactez votre conseiller.	Your account has been frozen by the bank (reason: {0}). Contact your advisor.	جمّد البنك حسابك (السبب: {0}). تواصل مع مستشارك.
+Votre compte a été clôturé.	Your account has been closed.	تم إغلاق حسابك.
+Votre compte a été clôturé (motif : {0}).	Your account has been closed (reason: {0}).	تم إغلاق حسابك (السبب: {0}).
+Votre compte est de nouveau actif.	Your account is active again.	حسابك نشط من جديد.
+Compte actif	Account active	الحساب نشط
+Compte bloqué	Account frozen	الحساب مجمَّد
+Compte clôturé	Account closed	الحساب مغلق
+Échéance de crédit impayée	Unpaid loan installment	قسط قرض غير مدفوع
+L'échéance n°{0} ({1}) n'a pas pu être prélevée : solde insuffisant.	Installment #{0} ({1}) could not be collected: insufficient balance.	تعذّر اقتطاع القسط رقم {0} ({1}): رصيد غير كافٍ.
+Crédit n°{0} – échéance {1}/{2}	Loan #{0} – installment {1}/{2}	القرض رقم {0} – القسط {1}/{2}
+Crédit entièrement remboursé	Loan fully repaid	تم سداد القرض بالكامل
+Échéance de crédit prélevée	Loan installment collected	تم اقتطاع قسط القرض
+Échéance {0}/{1} : {2}	Installment {0}/{1}: {2}	القسط {0}/{1}: {2}
+Session client requise.	Client session required.	تلزم جلسة زبون.
+Compte introuvable.	Account not found.	الحساب غير موجود.
+Ce compte a été clôturé par la banque. Votre session a expiré.	This account has been closed by the bank. Your session has expired.	أغلق البنك هذا الحساب. انتهت جلستك.
+Votre compte est bloqué par la banque. Contactez votre conseiller.	Your account is frozen by the bank. Contact your advisor.	حسابك مجمَّد من قِبل البنك. تواصل مع مستشارك.
+Votre compte est bloqué par la banque (motif : {0}). Contactez votre conseiller.	Your account is frozen by the bank (reason: {0}). Contact your advisor.	حسابك مجمَّد من قِبل البنك (السبب: {0}). تواصل مع مستشارك.
+Accès réservé au banquier.	Banker access only.	الدخول مخصّص للمصرفي.
+Votre session a expiré. Veuillez vous reconnecter.	Your session has expired. Please sign in again.	انتهت جلستك. يرجى تسجيل الدخول من جديد.
+Le montant doit être supérieur à zéro.	The amount must be greater than zero.	يجب أن يكون المبلغ أكبر من صفر.
+Montant trop élevé (max {0}).	Amount too high (max {0}).	المبلغ مرتفع جداً (الحد الأقصى {0}).
+Deux décimales maximum.	Two decimals maximum.	رقمان عشريان كحد أقصى.
+Le mot de passe doit contenir au moins 6 caractères.	The password must have at least 6 characters.	يجب أن تحتوي كلمة المرور على 6 أحرف على الأقل.
+Le mot de passe doit contenir au moins une lettre et un chiffre.	The password must contain at least one letter and one digit.	يجب أن تحتوي كلمة المرور على حرف ورقم على الأقل.
+UstoPay — Banquier	UstoPay — Banker	UstoPay — المصرفي
+Espace banquier	Banker workspace	فضاء المصرفي
+Accès réservé au personnel de la banque.	Restricted to bank staff.	الدخول مخصّص لموظفي البنك.
+Mot de passe banquier	Banker password	كلمة مرور المصرفي
+Déconnexion	Sign out	تسجيل الخروج
+Tableau de bord	Dashboard	لوحة القيادة
+Clients	Customers	الزبائن
+Retraits à valider	Withdrawals to approve	عمليات سحب للموافقة
+Demandes de crédit	Loan applications	طلبات القروض
+Notifications temps réel indisponibles : {0}	Real-time notifications unavailable: {0}	الإشعارات الفورية غير متاحة: {0}
+{0} nouveau	{0} new	{0} جديدة
+{0} nouveaux	{0} new	{0} جديدة
+Rechercher (nom, n° de compte)	Search (name, account no.)	بحث (الاسم، رقم الحساب)
+Comptes ouverts en ligne	Accounts opened online	الحسابات المفتوحة عبر الإنترنت
+Sélectionnez un client	Select a customer	اختر زبوناً
+{0} compte(s) · encours total {1}	{0} account(s) · total deposits {1}	الحسابات: {0} · إجمالي الودائع {1}
+Aucun client	No customers	لا يوجد زبائن
+● {0}	● {0}	• {0}
+Opération au guichet	Counter operation	عملية في الشباك
+Débloquer	Unfreeze	إلغاء التجميد
+Bloquer	Freeze	تجميد
+Clôturer	Close	إغلاق
+Compte euros	Euro account	حساب اليورو
+Compte dollars	Dollar account	حساب الدولار
+Âge	Age	العمر
+Salaire	Salary	الراتب
+Statut	Status	الحالة
+Fiche client	Customer details	بطاقة الزبون
+Écrire au client	Message customer	مراسلة الزبون
+Crédits	Loans	القروض
+Exporter le relevé en PDF	Export statement as PDF	تصدير الكشف بصيغة PDF
+{0}/{1} échéances · restant dû {2}	{0}/{1} installments · outstanding {2}	الأقساط {0}/{1} · المتبقي {2}
+Ex. : dépôt d'espèces	E.g. cash deposit	مثال: إيداع نقدي
+Solde {0} du client : {1}	Customer {0} balance: {1}	رصيد الزبون بعملة {0}: {1}
+Valider l'opération	Confirm operation	تأكيد العملية
+Versement de {0} enregistré	Deposit of {0} recorded	تم تسجيل إيداع {0}
+Retrait de {0} enregistré	Withdrawal of {0} recorded	تم تسجيل سحب {0}
+Bloquer le compte	Freeze the account	تجميد الحساب
+Le client pourra se connecter et consulter son compte, mais aucun mouvement d'argent ne sera possible (virements, retraits, change, crédit). Il est prévenu immédiatement.	The customer can still sign in and view the account, but no money can be moved (transfers, withdrawals, exchange, loans). They are notified immediately.	سيتمكن الزبون من الدخول والاطّلاع على حسابه، لكن دون أي حركة مالية (تحويلات، سحب، صرف، قروض). يُبلَّغ فوراً.
+Clôturer le compte	Close the account	إغلاق الحساب
+Clôturer définitivement	Close permanently	إغلاق نهائي
+Les soldes (DZD, EUR, USD) doivent être nuls et aucun crédit ne doit être en cours. Le client est déconnecté et ne pourra plus se connecter. Cette action est irréversible.	Balances (DZD, EUR, USD) must be zero and no loan may be ongoing. The customer is signed out and can no longer sign in. This cannot be undone.	يجب أن تكون الأرصدة (DZD، EUR، USD) صفراً وألّا يكون هناك قرض جارٍ. يُفصَل الزبون ولن يتمكن من الدخول مجدداً. لا يمكن التراجع عن هذا الإجراء.
+Débloquer le compte	Unfreeze the account	إلغاء تجميد الحساب
+Le client retrouve l'usage normal de son compte.	The customer regains normal use of the account.	يستعيد الزبون الاستعمال العادي لحسابه.
+Commentaire (facultatif)	Comment (optional)	تعليق (اختياري)
+Ex. : opération suspecte	E.g. suspicious activity	مثال: عملية مشبوهة
+Compte de {0} : {1}	{0}'s account: {1}	حساب {0}: {1}
+Sélectionnez une conversation	Select a conversation	اختر محادثة
+Conversations avec les clients	Conversations with customers	المحادثات مع الزبائن
+Actualiser	Refresh	تحديث
+Calculé par le serveur le {0} · mis à jour en temps réel	Computed by the server on {0} · updated in real time	حسبه الخادم في {0} · يُحدَّث في الوقت الفعلي
+Clients actifs	Active customers	الزبائن النشطون
+{0} bloqué(s) · {1} clôturé(s)	{0} frozen · {1} closed	مجمَّدة: {0} · مغلقة: {1}
+Dépôts en dinars	Dinar deposits	الودائع بالدينار
+Encours total ≈ {0}	Total deposits ≈ {0}	إجمالي الودائع ≈ {0}
+Dépôts en devises	Currency deposits	الودائع بالعملات
+Crédits en cours	Ongoing loans	القروض الجارية
+Capital restant dû {0}	Outstanding principal {0}	رأس المال المتبقي {0}
+Mouvements en dinars sur 14 jours	Dinar movements over 14 days	الحركات بالدينار خلال 14 يوماً
+{0} opération(s) · survolez une journée pour le détail	{0} transaction(s) · hover over a day for details	العمليات: {0} · مرّر المؤشر على يوم لرؤية التفاصيل
+Valider	Approve	موافقة
+Voir	View	عرض
+Ouvrir	Open	فتح
+{0} retrait(s) à valider	{0} withdrawal(s) to approve	عمليات سحب للموافقة: {0}
+Au-delà de {0}	Above {0}	فوق {0}
+{0} message(s) non lu(s)	{0} unread message(s)	رسائل غير مقروءة: {0}
+Messagerie clients	Customer messages	رسائل الزبائن
+{0} virement(s) permanent(s) actif(s)	{0} active standing order(s)	تحويلات دائمة نشطة: {0}
+Exécutés automatiquement par le serveur	Run automatically by the server	ينفّذها الخادم تلقائياً
+{0} crédit(s) accordé(s) sur {1}	{0} loan(s) granted out of {1}	قروض ممنوحة: {0} من {1}
+Aucune demande	No applications	لا توجد طلبات
+{0} d'acceptation · {1} prêtés	{0} accepted · {1} lent	نسبة القبول {0} · المبلغ المُقرَض {1}
+Plus gros dépôts (DZD)	Largest deposits (DZD)	أكبر الودائع (DZD)
+À traiter	To do	للمعالجة
+Les retraits de plus de {0} demandés en ligne attendent votre décision	Online withdrawals above {0} are waiting for your decision	عمليات السحب عبر الإنترنت التي تفوق {0} تنتظر قرارك
+Historique	History	السجل
+{0} · {1} · demandé le {2} · « {3} »	{0} · {1} · requested on {2} · “{3}”	{0} · {1} · طُلب في {2} · «{3}»
+Commentaire pour le client (facultatif)	Comment for the customer (optional)	تعليق للزبون (اختياري)
+Refuser	Decline	رفض
+Solde actuel du client : {0}	Customer's current balance: {0}	الرصيد الحالي للزبون: {0}
+Solde actuel du client : {0} — insuffisant	Customer's current balance: {0} — insufficient	الرصيد الحالي للزبون: {0} — غير كافٍ
+Traité le {0}	Processed on {0}	عولج في {0}
+Traité le {0} · « {1} »	Processed on {0} · “{1}”	عولج في {0} · «{1}»
+Aucune demande en attente	No pending requests	لا توجد طلبات قيد الانتظار
+Valider le retrait	Approve withdrawal	الموافقة على السحب
+Refuser le retrait	Decline withdrawal	رفض السحب
+Le compte de {0} sera débité de {1}. Le client est prévenu immédiatement.	{0}'s account will be debited {1}. The customer is notified immediately.	سيُخصم {1} من حساب {0}. يُبلَّغ الزبون فوراً.
+La demande de {0} ({1}) sera refusée. Le client est prévenu immédiatement.	{0}'s request ({1}) will be declined. The customer is notified immediately.	سيُرفض طلب {0} ({1}). يُبلَّغ الزبون فوراً.
+Évaluées automatiquement : âge du client et mensualités ≤ 30 % du salaire	Assessed automatically: customer age and installments ≤ 30 % of salary	تُقيَّم تلقائياً: عمر الزبون والأقساط ≤ 30 % من الراتب
+Accordés	Granted	الممنوحة
+Refusés	Declined	المرفوضة
+Montant accordé	Amount granted	المبلغ الممنوح
+{0} — {1} sur {2} mois	{0} — {1} over {2} months	{0} — {1} على {2} شهراً
+{0} · {1} · {2} ans · salaire {3} · mensualité {4}	{0} · {1} · age {2} · salary {3} · monthly {4}	{0} · {1} · العمر {2} · الراتب {3} · القسط {4}
+Accordé	Granted	ممنوح
+Les clients voient les nouveaux taux immédiatement	Customers see the new rates immediately	يرى الزبائن الأسعار الجديدة فوراً
+Dernière mise à jour : {0}	Last update: {0}	آخر تحديث: {0}
+Achat (DZD)	Buy (DZD)	الشراء (DZD)
+Vente (DZD)	Sell (DZD)	البيع (DZD)
+Mettre à jour	Update	تحديث
+Taux invalide.	Invalid rate.	سعر غير صالح.
+Taux {0} mis à jour	{0} rate updated	تم تحديث سعر {0}
+PDF	PDF	PDF
+UstoPay — Serveur	UstoPay — Server	UstoPay — الخادم
+Serveur UstoPay	UstoPay server	خادم UstoPay
+Middleware Java RMI · port {0} · un thread par requête · notifications par rappel RMI	Java RMI middleware · port {0} · one thread per request · notifications by RMI callback	وسيط Java RMI · المنفذ {0} · خيط لكل طلب · إشعارات عبر استدعاء RMI
+Démarrage…	Starting…	جارٍ التشغيل…
+Comptes	Accounts	الحسابات
+Threads actifs	Active threads	الخيوط النشطة
+Abonnés temps réel	Real-time subscribers	المشتركون الفوريون
+Journal	Log	السجل
+En ligne	Online	متصل
+Versement espèces	Cash deposit	إيداع نقدي
+Retrait DAB	ATM withdrawal	سحب من الصراف الآلي
+Nos cartes : Classic, Gold, Platinum et Black	Our cards: Classic, Gold, Platinum and Black	بطاقاتنا: Classic وGold وPlatinum وBlack
+Mes cartes	My cards	بطاقاتي
+Demander une carte	Request a card	طلب بطاقة
+Demandez une carte et gérez vos cartes en toute sécurité.	Request a card and manage your cards securely.	اطلب بطاقة وأدِر بطاقاتك بأمان.
+Vous n'avez pas encore de carte bancaire.	You don't have a bank card yet.	ليست لديك بطاقة بنكية بعد.
+Choisir ma carte	Choose my card	اختيار بطاقتي
+Carte {0}	{0} card	بطاقة {0}
+Carte {0} · {1}	{0} card · {1}	بطاقة {0} · {1}
+Active	Active	نشطة
+Bloquée	Blocked	محظورة
+Refusée	Rejected	مرفوضة
+Opposée	Cancelled	ملغاة
+Expire fin {0} · cotisation annuelle {1}	Expires end of {0} · annual fee {1}	تنتهي نهاية {0} · الاشتراك السنوي {1}
+Bloquée par votre conseiller.	Blocked by your advisor.	حظرها مستشارك.
+Bloquée par votre conseiller (motif : {0}).	Blocked by your advisor (reason: {0}).	حظرها مستشارك (السبب: {0}).
+Vous avez bloqué cette carte : les paiements et retraits sont refusés.	You blocked this card: payments and withdrawals are declined.	لقد حظرت هذه البطاقة: المدفوعات والسحوبات مرفوضة.
+Carte débloquée	Card unblocked	تم إلغاء حظر البطاقة
+Carte bloquée temporairement	Card temporarily blocked	تم حظر البطاقة مؤقتاً
+Faire opposition	Report lost or stolen	الإبلاغ عن فقدان أو سرقة
+En cas de perte ou de vol, la carte est annulée définitivement. Vous pourrez demander une nouvelle carte.	If your card is lost or stolen, it is cancelled permanently. You can then request a new card.	في حال الفقدان أو السرقة تُلغى البطاقة نهائياً، ويمكنك طلب بطاقة جديدة.
+Opposition enregistrée : la carte est annulée	Report recorded: the card is cancelled	تم تسجيل البلاغ: أُلغيت البطاقة
+Plafond de paiement (par mois)	Payment limit (per month)	سقف الدفع (شهرياً)
+Plafond de retrait (par mois)	Withdrawal limit (per month)	سقف السحب (شهرياً)
+Maximum {0}	Maximum {0}	الحد الأقصى {0}
+Enregistrer les réglages	Save settings	حفظ الإعدادات
+Réglages de la carte enregistrés	Card settings saved	تم حفظ إعدادات البطاقة
+Paiements en ligne	Online payments	الدفع عبر الإنترنت
+Achats sur internet	Internet purchases	المشتريات عبر الإنترنت
+Paiement sans contact	Contactless payment	الدفع بدون تلامس
+Paiement en approchant la carte du terminal	Pay by holding the card near the terminal	الدفع بتقريب البطاقة من الجهاز
+Plafonds et options	Limits and options	الأسقف والخيارات
+Demande en cours	Request in progress	طلب قيد المعالجة
+Demande envoyée le {0}. Votre conseiller l'examine : vous serez prévenu dès sa décision.	Request sent on {0}. Your advisor is reviewing it: you'll be notified as soon as they decide.	أُرسل الطلب في {0}. يدرسه مستشارك وستُبلَّغ فور اتخاذ القرار.
+Cotisation annuelle débitée à l'acceptation : {0}	Annual fee charged on approval: {0}	الاشتراك السنوي يُخصم عند القبول: {0}
+Demande refusée le {0}	Request rejected on {0}	رُفض الطلب في {0}
+Annulée le {0}	Cancelled on {0}	أُلغيت في {0}
+Une demande de carte est déjà en cours d'examen.	A card request is already being reviewed.	هناك طلب بطاقة قيد الدراسة بالفعل.
+Choisissez une carte.	Choose a card.	اختر بطاقة.
+Salaire minimum : {0}	Minimum salary: {0}	الحد الأدنى للراتب: {0}
+Solde insuffisant pour la cotisation	Balance too low for the fee	الرصيد غير كافٍ للاشتراك
+Vous avez déjà cette carte	You already have this card	لديك هذه البطاقة بالفعل
+Carte {0} : cotisation annuelle de {1}, débitée quand votre conseiller accepte la demande. Plafonds jusqu'à {2} de paiements et {3} de retraits par mois.	{0} card: annual fee of {1}, charged when your advisor approves the request. Limits up to {2} in payments and {3} in withdrawals per month.	بطاقة {0}: اشتراك سنوي قدره {1} يُخصم عند قبول مستشارك للطلب. أسقف تصل إلى {2} للمدفوعات و{3} للسحوبات شهرياً.
+Votre conseiller examine la demande et vous répond rapidement.	Your advisor reviews the request and replies quickly.	يدرس مستشارك الطلب ويرد عليك بسرعة.
+Demande de carte envoyée à votre conseiller	Card request sent to your advisor	أُرسل طلب البطاقة إلى مستشارك
+Sans condition de revenu	No income requirement	بدون شرط دخل
+Salaire à partir de {0}	Salary from {0}	راتب ابتداءً من {0}
+{0} / an	{0} / year	{0} / سنة
+Bloquée par la banque	Blocked by the bank	محظورة من البنك
+Demandes de cartes	Card requests	طلبات البطاقات
+Acceptez ou refusez les demandes de cartes bancaires de vos clients	Approve or reject your clients' bank card requests	اقبل أو ارفض طلبات البطاقات البنكية لزبائنك
+Cartes émises et historique	Issued cards and history	البطاقات الصادرة والسجل
+Cartes bancaires	Bank cards	البطاقات البنكية
+expire fin {0}	expires end of {0}	تنتهي نهاية {0}
+Traitée le {0}	Processed on {0}	عولجت في {0}
+Motif (communiqué au client)	Reason (shown to the client)	السبب (يُبلَّغ للزبون)
+Bloquer la carte	Block card	حظر البطاقة
+La carte {0} de {1} sera bloquée. Le client est prévenu et ne pourra pas la débloquer lui-même.	{1}'s {0} card will be blocked. The client is notified and can't unblock it themselves.	ستُحظر بطاقة {0} الخاصة بـ{1}. سيُبلَّغ الزبون ولن يتمكن من إلغاء الحظر بنفسه.
+Carte bloquée	Card blocked	تم حظر البطاقة
+Compte n° {0} · demandée le {1}	Account no. {0} · requested on {1}	الحساب رقم {0} · طُلبت في {1}
+Salaire : {0} (minimum {1})	Salary: {0} (minimum {1})	الراتب: {0} (الحد الأدنى {1})
+Solde : {0} · cotisation : {1}	Balance: {0} · fee: {1}	الرصيد: {0} · الاشتراك: {1}
+Solde : {0} · cotisation : {1} — insuffisant	Balance: {0} · fee: {1} — insufficient	الرصيد: {0} · الاشتراك: {1} — غير كافٍ
+Accepter	Approve	قبول
+Accepter la demande	Approve the request	قبول الطلب
+Refuser la demande	Reject the request	رفض الطلب
+La carte {0} de {1} sera émise et la cotisation de {2} débitée de son compte. Le client est prévenu immédiatement.	{1}'s {0} card will be issued and the {2} fee charged to their account. The client is notified right away.	ستُصدر بطاقة {0} الخاصة بـ{1} ويُخصم الاشتراك {2} من حسابه. سيُبلَّغ الزبون فوراً.
+La demande de carte {0} de {1} sera refusée. Le client est prévenu immédiatement.	{1}'s {0} card request will be rejected. The client is notified right away.	سيُرفض طلب بطاقة {0} الخاص بـ{1}. سيُبلَّغ الزبون فوراً.
+Carte accordée	Card approved	تم منح البطاقة
+Demande refusée	Request rejected	تم رفض الطلب
+Cotisation carte	Card fee	اشتراك البطاقة
+Cotisation annuelle carte {0}	{0} card annual fee	الاشتراك السنوي لبطاقة {0}
+La carte {0} exige un salaire mensuel d'au moins {1} (le vôtre : {2}).	The {0} card requires a monthly salary of at least {1} (yours: {2}).	تتطلب بطاقة {0} راتباً شهرياً لا يقل عن {1} (راتبك: {2}).
+Solde insuffisant pour la cotisation annuelle de {0}.	Balance too low for the {0} annual fee.	الرصيد غير كافٍ للاشتراك السنوي البالغ {0}.
+Vous avez déjà une carte {0}.	You already have a {0} card.	لديك بطاقة {0} بالفعل.
+Nouvelle demande de carte	New card request	طلب بطاقة جديد
+{0} demande une carte {1}.	{0} is requesting a {1} card.	{0} يطلب بطاقة {1}.
+Cette carte n'est plus utilisable.	This card can no longer be used.	لم تعد هذه البطاقة صالحة للاستعمال.
+Cette carte a été bloquée par la banque : contactez votre conseiller.	This card was blocked by the bank: contact your advisor.	حظر البنك هذه البطاقة: اتصل بمستشارك.
+Opposition (perte ou vol) déclarée en ligne	Lost or stolen, reported online	إبلاغ عن فقدان أو سرقة عبر الإنترنت
+Opposition sur une carte	Card reported lost or stolen	إبلاغ عن بطاقة مفقودة أو مسروقة
+{0} a fait opposition sur sa carte {1}.	{0} reported their {1} card lost or stolen.	أبلغ {0} عن فقدان أو سرقة بطاقته {1}.
+Plafond de paiement : entre {0} et {1}.	Payment limit: between {0} and {1}.	سقف الدفع: بين {0} و{1}.
+Plafond de retrait : entre {0} et {1}.	Withdrawal limit: between {0} and {1}.	سقف السحب: بين {0} و{1}.
+Carte introuvable.	Card not found.	البطاقة غير موجودة.
+Le compte du client est bloqué : refusez la demande.	The client's account is frozen: reject the request.	حساب الزبون مجمَّد: ارفض الطلب.
+Solde du client insuffisant pour la cotisation ({0}) : refusez la demande.	The client's balance is too low for the fee ({0}): reject the request.	رصيد الزبون غير كافٍ للاشتراك ({0}): ارفض الطلب.
+Demande de carte refusée	Card request rejected	تم رفض طلب البطاقة
+Votre carte {0} est prête. Cotisation débitée : {1}.	Your {0} card is ready. Fee charged: {1}.	بطاقتك {0} جاهزة. الاشتراك المخصوم: {1}.
+Votre demande de carte {0} a été refusée.	Your {0} card request was rejected.	تم رفض طلب بطاقتك {0}.
+Votre demande de carte {0} a été refusée. {1}	Your {0} card request was rejected. {1}	تم رفض طلب بطاقتك {0}. {1}
+Carte bloquée par la banque	Card blocked by the bank	حظر البنك البطاقة
+Votre carte {0} a été bloquée par votre conseiller.	Your {0} card was blocked by your advisor.	حظر مستشارك بطاقتك {0}.
+Votre carte {0} a été bloquée par votre conseiller (motif : {1}).	Your {0} card was blocked by your advisor (reason: {1}).	حظر مستشارك بطاقتك {0} (السبب: {1}).
+Votre carte {0} est de nouveau utilisable.	Your {0} card can be used again.	أصبحت بطاقتك {0} صالحة للاستعمال من جديد.
+Salaire insuffisant (le vôtre : {0})	Salary too low (yours: {0})	الراتب غير كافٍ (راتبك: {0})
+Salaire insuffisant	Salary too low	الراتب غير كافٍ
+Cartes	Cards	البطاقات
+Nouvelle carte	New card	بطاقة جديدة
+Demandée le {0}	Requested on {0}	طُلبت في {0}
+{0} · expire fin {1}	{0} · expires end of {1}	{0} · تنتهي نهاية {1}
+Plafonds	Limits	الأسقف
+Détails	Details	التفاصيل
+Opposition	Lost / stolen	فقدان / سرقة
+Votre conseiller examine la demande : vous serez prévenu dès sa décision.	Your advisor is reviewing the request: you'll be notified as soon as they decide.	يدرس مستشارك الطلب: ستُبلَّغ فور اتخاذ القرار.
+Réglages de la carte	Card settings	إعدادات البطاقة
+Plafond de paiement	Payment limit	سقف الدفع
+Plafond de retrait	Withdrawal limit	سقف السحب
+{0} / mois	{0} / month	{0} / شهر
+Plafonds de la carte	Card limits	أسقف البطاقة
+Gamme	Type	الفئة
+Numéro	Number	الرقم
+Expiration	Expiry	تاريخ الانتهاء
+Cotisation annuelle	Annual fee	الاشتراك السنوي
+Émise le	Issued on	صدرت في
+Pour votre sécurité, le numéro complet n'est jamais affiché.	For your security, the full number is never shown.	حفاظاً على أمانك، لا يُعرض الرقم الكامل أبداً.
+Choisissez votre carte	Choose your card	اختر بطاقتك
+Demander la carte {0}	Request the {0} card	طلب بطاقة {0}
+Demander	Request	طلب
+Paiements jusqu'à {0} par mois	Payments up to {0} per month	مدفوعات حتى {0} شهرياً
+Retraits jusqu'à {0} par mois	Withdrawals up to {0} per month	سحوبات حتى {0} شهرياً
+Paiement sans contact et achats en ligne	Contactless and online payments	الدفع بدون تلامس والشراء عبر الإنترنت
+Blocage instantané depuis l'application	Instant blocking from the app	حظر فوري من التطبيق
+En cours d'examen	Under review	قيد الدراسة
+0 % · Qard Hassan	0 % · Qard Hassan	0 % · قرض حسن
+Total à rembourser	Total to repay	المبلغ الإجمالي للسداد
+Qard Hassan sans intérêts, évalués automatiquement : âge du client et mensualités ≤ 30 % du salaire	Interest-free Qard Hassan, assessed automatically: customer age and installments ≤ 30 % of salary	قرض حسن بدون فوائد، يُقيَّم تلقائياً: عمر الزبون والأقساط ≤ 30 % من الراتب
+En attente de validation	Awaiting approval	في انتظار الموافقة
+Nouvelle demande d'ouverture	New account request	طلب فتح حساب جديد
+{0} demande l'ouverture d'un compte.	{0} is requesting a new account.	{0} يطلب فتح حساب.
+Votre demande d'ouverture de compte est en cours d'examen par la banque. Vous pourrez vous connecter dès qu'elle sera validée.	Your account request is being reviewed by the bank. You will be able to sign in as soon as it is approved.	طلب فتح حسابك قيد الدراسة من طرف البنك. يمكنك تسجيل الدخول بمجرد الموافقة عليه.
+Votre demande d'ouverture de compte a été refusée par la banque (motif : {0}).	Your account request was rejected by the bank (reason: {0}).	رفض البنك طلب فتح حسابك (السبب: {0}).
+Votre demande d'ouverture de compte a été refusée par la banque.	Your account request was rejected by the bank.	رفض البنك طلب فتح حسابك.
+Ce compte n'est pas encore ouvert : validez ou refusez d'abord la demande.	This account is not open yet: approve or reject the request first.	هذا الحساب غير مفتوح بعد: وافق على الطلب أو ارفضه أولاً.
+Indiquez le motif du refus : il est communiqué au client.	Enter the reason for rejection: it is shared with the customer.	أدخل سبب الرفض: سيتم إبلاغه للزبون.
+Ouverture du compte validée par la banque	Account opening approved by the bank	وافق البنك على فتح الحساب
+Demande envoyée, {0} !	Request sent, {0}!	تم إرسال الطلب، {0}!
+Compris	Got it	حسناً
+Ouvertures de compte	Account openings	فتح الحسابات
+Vérifiez l'identité des nouveaux clients avant d'activer leur compte	Check new customers' identity before activating their account	تحقق من هوية الزبائن الجدد قبل تفعيل حساباتهم
+Demandes refusées	Rejected requests	الطلبات المرفوضة
+Motif du refus (communiqué au client)	Reason for rejection (shared with the customer)	سبب الرفض (يُبلَّغ للزبون)
+Compte n° {0} · demandé le {1}	Account no. {0} · requested on {1}	الحساب رقم {0} · طُلب في {1}
+{0} ans · né(e) le {1} · salaire {2}	{0} years old · born on {1} · salary {2}	{0} سنة · مولود(ة) في {1} · الراتب {2}
+Examiner la demande	Review the request	دراسة الطلب
+Indiquez le motif du refus.	Enter the reason for rejection.	أدخل سبب الرفض.
+Valider l'ouverture	Approve the account	الموافقة على فتح الحساب
+Refuser l'ouverture	Reject the account	رفض فتح الحساب
+La demande de {0} sera refusée. Le motif lui sera indiqué à sa prochaine tentative de connexion.	{0}'s request will be rejected. The reason will be shown at their next sign-in attempt.	سيُرفض طلب {0}. سيظهر له السبب عند محاولة الدخول القادمة.
+Compte activé	Account activated	تم تفعيل الحساب
+Votre conseiller vous remettra un mot de passe provisoire après validation de votre demande.	Your advisor will give you a temporary password once your request is approved.	سيمنحك مستشارك كلمة مرور مؤقتة بعد الموافقة على طلبك.
+Un conseiller va examiner votre demande. Une fois validée, il vous remettra un mot de passe provisoire que vous changerez à votre première connexion. Notez votre numéro de compte, il vous servira d'identifiant.	An advisor will review your request. Once approved, they will give you a temporary password that you will change at your first login. Write down your account number: it is your login ID.	سيدرس مستشار طلبك. بعد الموافقة، سيمنحك كلمة مرور مؤقتة تغيّرها عند أول تسجيل دخول. احتفظ برقم حسابك، فهو معرّف الدخول الخاص بك.
+Choisissez votre mot de passe	Choose your password	اختر كلمة المرور
+Vous utilisez le mot de passe provisoire donné par votre conseiller. Pour votre sécurité, remplacez-le par un mot de passe personnel.	You are using the temporary password given by your advisor. For your security, replace it with a personal password.	أنت تستخدم كلمة المرور المؤقتة التي منحها لك مستشارك. لأمانك، استبدلها بكلمة مرور شخصية.
+Mot de passe enregistré	Password saved	تم حفظ كلمة المرور
+Choisissez un mot de passe différent de l'actuel.	Choose a password different from the current one.	اختر كلمة مرور مختلفة عن الحالية.
+Changez d'abord le mot de passe provisoire donné par la banque.	First change the temporary password given by the bank.	غيّر أولاً كلمة المرور المؤقتة التي منحها البنك.
+Le compte de {0} sera activé et un mot de passe provisoire sera généré pour le client.	{0}'s account will be activated and a temporary password will be generated for the client.	سيتم تفعيل حساب {0} وإنشاء كلمة مرور مؤقتة للعميل.
+Remettez ces identifiants à {0}. Le mot de passe est provisoire : le client devra le changer à sa première connexion.	Give these credentials to {0}. The password is temporary: the client must change it at first login.	سلّم بيانات الدخول هذه إلى {0}. كلمة المرور مؤقتة: يجب على العميل تغييرها عند أول تسجيل دخول.
+Mot de passe provisoire	Temporary password	كلمة المرور المؤقتة
+Il ne sera plus affiché : notez-le avant de fermer.	It will not be shown again: write it down before closing.	لن تُعرض مرة أخرى: دوّنها قبل الإغلاق.
+Assistant	Assistant	المساعد
+Nouvelle conversation	New conversation	محادثة جديدة
+Posez votre question à Mizan…	Ask Mizan a question…	اطرح سؤالك على ميزان…
+Action préparée par Mizan : rien n'est fait sans votre confirmation.	Prepared by Mizan: nothing happens without your confirmation.	إجراء أعدّه ميزان: لا يُنفَّذ شيء دون تأكيدك.
+Action effectuée	Action completed	تم تنفيذ الإجراء
+Action annulée.	Action cancelled.	تم إلغاء الإجراء.
+Votre conseiller virtuel, propulsé par gpt-oss-120b (Groq).	Your virtual advisor, powered by gpt-oss-120b (Groq).	مستشارك الافتراضي، مدعوم بـ gpt-oss-120b (Groq).
+Votre assistant de travail, propulsé par gpt-oss-120b (Groq)	Your work assistant, powered by gpt-oss-120b (Groq)	مساعدك في العمل، مدعوم بـ gpt-oss-120b (Groq)
+Bonjour ! Je suis Mizan, votre assistant UstoPay. Je peux consulter vos comptes, expliquer vos opérations et préparer des virements, changes, demandes de crédit ou de carte — vous confirmez toujours avant que quoi que ce soit soit fait.	Hello! I'm Mizan, your UstoPay assistant. I can look at your accounts, explain your transactions and prepare transfers, currency exchanges, loan or card requests — you always confirm before anything is done.	مرحبًا! أنا ميزان، مساعدك في UstoPay. يمكنني الاطلاع على حساباتك وشرح عملياتك وإعداد التحويلات وعمليات الصرف وطلبات التمويل أو البطاقات — وأنت تؤكّد دائمًا قبل تنفيذ أي شيء.
+Bonjour ! Je suis Mizan, votre assistant. Je peux résumer l'activité, examiner un client ou une demande, rédiger des réponses et préparer vos décisions (validations, refus, opérations au guichet) — vous confirmez chacune d'elles.	Hello! I'm Mizan, your assistant. I can summarize activity, review a client or a request, draft replies and prepare your decisions (approvals, rejections, counter operations) — you confirm each one.	مرحبًا! أنا ميزان، مساعدك. يمكنني تلخيص النشاط وفحص عميل أو طلب وصياغة الردود وإعداد قراراتك (الموافقة، الرفض، عمليات الشباك) — وأنت تؤكّد كل واحد منها.
+Quel est mon solde ?	What is my balance?	ما هو رصيدي؟
+Mes 5 dernières opérations	My last 5 transactions	آخر 5 عمليات لي
+Combien puis-je emprunter sur 24 mois ?	How much can I borrow over 24 months?	كم يمكنني أن أقترض على 24 شهرًا؟
+Quelle carte me conseilles-tu ?	Which card do you recommend?	أي بطاقة تنصحني بها؟
+Qu'est-ce qui attend ma validation ?	What is waiting for my approval?	ما الذي ينتظر موافقتي؟
+Résume l'activité de la banque	Summarize the bank's activity	لخّص نشاط البنك
+Examine les demandes d'ouverture en attente	Review the pending account openings	افحص طلبات فتح الحسابات المعلّقة
+Quels clients ont des messages non lus ?	Which clients have unread messages?	أي العملاء لديهم رسائل غير مقروءة؟
+Demande de crédit	Loan request	طلب تمويل
+Message au conseiller	Message to advisor	رسالة إلى المستشار
+Nouveau bénéficiaire	New beneficiary	مستفيد جديد
+Supprimer un bénéficiaire	Remove a beneficiary	حذف مستفيد
+Arrêt d'un virement permanent	Stop a standing order	إيقاف تحويل دائم
+Demande de retrait important	Large withdrawal request	طلب سحب كبير
+Demande de carte	Card request	طلب بطاقة
+Blocage de carte	Card block	حظر البطاقة
+Opposition sur carte	Card cancellation	إلغاء البطاقة
+Réglages de carte	Card settings	إعدادات البطاقة
+Mise à jour du profil	Profile update	تحديث الملف الشخصي
+Réponse à un client	Reply to a client	رد على عميل
+Ouverture de compte	Account opening	فتح حساب
+Statut de compte	Account status	حالة الحساب
+Retrait important	Large withdrawal	سحب كبير
+Mot de passe incorrect.	Incorrect password.	كلمة المرور غير صحيحة.
+Mot de passe obligatoire pour confirmer cette opération.	Password required to confirm this operation.	كلمة المرور مطلوبة لتأكيد هذه العملية.
+Saisissez votre mot de passe pour confirmer. Il n'est jamais envoyé à Mizan.	Enter your password to confirm. It is never sent to Mizan.	أدخل كلمة المرور للتأكيد. لا تُرسل أبدًا إلى ميزان.
+Saisissez votre mot de passe pour confirmer l'opération.	Enter your password to confirm the operation.	أدخل كلمة المرور لتأكيد العملية.
+Confirmer le retrait	Confirm withdrawal	تأكيد السحب
+Confirmer le versement	Confirm deposit	تأكيد الإيداع
+Demande de retrait	Withdrawal request	طلب سحب
+Retirer {0}	Withdraw {0}	سحب {0}
+Verser {0}	Deposit {0}	إيداع {0}
+Retrait de {0}{1}.\nNouveau solde : {2}.	Withdrawal of {0}{1}.\nNew balance: {2}.	سحب {0}{1}.\nالرصيد الجديد: {2}.
+Versement de {0}{1}.\nNouveau solde : {2}.	Deposit of {0}{1}.\nNew balance: {2}.	إيداع {0}{1}.\nالرصيد الجديد: {2}.
+Retrait de {0} : au-delà de {1}, la demande est envoyée à votre conseiller pour validation.	Withdrawal of {0}: above {1}, the request is sent to your advisor for approval.	سحب {0}: فوق {1}، يُرسل الطلب إلى مستشارك للموافقة عليه.
+Étape {0} sur {1}	Step {0} of {1}	الخطوة {0} من {1}
+Passer le guide	Skip the guide	تخطي الدليل
+Précédent	Previous	السابق
+Suivant	Next	التالي
+Commencer	Start	ابدأ
+Terminer	Finish	إنهاء
+Bienvenue sur UstoPay	Welcome to UstoPay	مرحبًا بك في UstoPay
+Bonjour {0} ! Ce petit guide vous présente l'application en une minute. Vous pouvez le passer à tout moment et le revoir depuis votre profil.	Hello {0}! This short guide shows you the app in one minute. You can skip it at any time and watch it again from your profile.	مرحبًا {0}! يعرّفك هذا الدليل القصير بالتطبيق في دقيقة واحدة. يمكنك تخطيه في أي وقت وإعادة مشاهدته من ملفك الشخصي.
+Le résumé de votre compte : votre solde, vos dernières opérations et des raccourcis vers les actions courantes.	Your account at a glance: your balance, your latest transactions and shortcuts to common actions.	ملخص حسابك: رصيدك وآخر عملياتك واختصارات إلى العمليات الشائعة.
+Votre compte courant en dinars et vos comptes en euros et en dollars. C'est ici que vous changez de l'argent d'une devise à l'autre.	Your current account in dinars and your euro and dollar accounts. This is where you exchange money between currencies.	حسابك الجاري بالدينار وحساباتك باليورو والدولار. هنا تقوم بصرف المال من عملة إلى أخرى.
+Demandez une carte bancaire, bloquez-la en un clic en cas de doute et réglez ses plafonds.	Request a bank card, block it in one click if in doubt, and set its limits.	اطلب بطاقة بنكية، واحظرها بنقرة واحدة عند الشك، واضبط حدودها.
+L'historique de toutes vos opérations, que vous pouvez exporter.	The history of all your transactions, which you can export.	سجل جميع عملياتك، ويمكنك تصديره.
+Déposez ou retirez de l'argent. Les retraits importants sont validés par votre conseiller.	Deposit or withdraw money. Large withdrawals are approved by your advisor.	أودع المال أو اسحبه. السحوبات الكبيرة يوافق عليها مستشارك.
+Envoyez de l'argent vers un autre compte UstoPay. Le nom du bénéficiaire est vérifié avant l'envoi.	Send money to another UstoPay account. The recipient's name is checked before sending.	أرسل المال إلى حساب UstoPay آخر. يتم التحقق من اسم المستفيد قبل الإرسال.
+Enregistrez les comptes que vous utilisez souvent et programmez des virements mensuels automatiques.	Save the accounts you use often and schedule automatic monthly transfers.	احفظ الحسابات التي تستخدمها كثيرًا وبرمج تحويلات شهرية تلقائية.
+Les cours d'achat et de vente de l'euro et du dollar, fixés par la banque.	The buying and selling rates of the euro and the dollar, set by the bank.	أسعار شراء وبيع اليورو والدولار، التي يحددها البنك.
+Simulez et demandez un financement Qard Hassan, sans intérêts, avec une réponse immédiate.	Simulate and request interest-free Qard Hassan financing, with an immediate answer.	قم بمحاكاة وطلب تمويل القرض الحسن بدون فوائد، مع رد فوري.
+Écrivez à votre conseiller. Un badge vous signale ses nouveaux messages.	Write to your advisor. A badge shows you their new messages.	راسل مستشارك. تنبهك شارة إلى رسائله الجديدة.
+Vos coordonnées, votre mot de passe, la langue et le thème de l'application. Vous pourrez y revoir ce guide.	Your contact details, your password, the app's language and theme. You can watch this guide again here.	بياناتك، كلمة المرور، لغة التطبيق ومظهره. يمكنك إعادة مشاهدة هذا الدليل من هنا.
+Mizan est votre assistant : posez-lui vos questions en langage naturel, il consulte vos comptes et prépare vos opérations. Le bouton rond en bas de l'écran l'ouvre depuis n'importe quelle page. Rien ne se fait sans votre confirmation.	Mizan is your assistant: ask it questions in plain language, it looks at your accounts and prepares your operations. The round button at the bottom of the screen opens it from any page. Nothing happens without your confirmation.	ميزان هو مساعدك: اطرح عليه أسئلتك بلغة عادية، فيطّلع على حساباتك ويحضّر عملياتك. يفتحه الزر الدائري أسفل الشاشة من أي صفحة. لا يتم أي شيء دون تأكيدك.
+Votre sécurité	Your security	أمانك
+Chaque opération d'argent vous demande votre mot de passe. Après 5 erreurs, le compte est bloqué 60 secondes. Ne communiquez jamais votre mot de passe, même à votre conseiller.	Every money operation asks for your password. After 5 mistakes, the account is blocked for 60 seconds. Never share your password, not even with your advisor.	كل عملية مالية تطلب كلمة المرور. بعد 5 أخطاء، يُحظر الحساب لمدة 60 ثانية. لا تشارك كلمة المرور أبدًا، ولا حتى مع مستشارك.
+Aide	Help	مساعدة
+Découvrez chaque section de l'application, étape par étape.	Discover each section of the app, step by step.	اكتشف كل قسم من التطبيق خطوة بخطوة.
+Revoir le guide	Watch the guide again	إعادة مشاهدة الدليل
+Paiement par carte	Card payment	الدفع بالبطاقة
+Afficher les détails	Show details	إظهار التفاصيل
+Masquer les détails	Hide details	إخفاء التفاصيل
+Copier le numéro	Copy number	نسخ الرقم
+Numéro de carte copié	Card number copied	تم نسخ رقم البطاقة
+Les détails se masquent automatiquement après une minute.	Details hide automatically after one minute.	تُخفى التفاصيل تلقائيًا بعد دقيقة.
+Afficher les détails de la carte	Show card details	إظهار تفاصيل البطاقة
+Pour votre sécurité, saisissez votre mot de passe pour voir le numéro complet, la date de validité et le cryptogramme (CVV).	For your security, enter your password to see the full number, the expiry date and the security code (CVV).	لأمانك، أدخل كلمة المرور لرؤية الرقم الكامل وتاريخ الصلاحية ورمز الأمان (CVV).
+Afficher	Show	إظهار
+Payer	Pay	دفع
+Payer avec la carte	Pay with the card	الدفع بالبطاقة
+Commerçant	Merchant	التاجر
+Ex. Jumia, Ouedkniss, supérette…	E.g. Jumia, Ouedkniss, grocery…	مثال: Jumia، Ouedkniss، بقالة…
+Disponible ce mois-ci : {0} sur {1}	Available this month: {0} of {1}	المتاح هذا الشهر: {0} من {1}
+En magasin	In store	في المتجر
+Indiquez le commerçant.	Enter the merchant.	أدخل اسم التاجر.
+Plafond mensuel : il reste {0}.	Monthly limit: {0} left.	السقف الشهري: يتبقى {0}.
+Activez d'abord les paiements en ligne dans les réglages de la carte.	First turn on online payments in the card settings.	فعّل أولًا الدفع عبر الإنترنت في إعدادات البطاقة.
+Activez d'abord le paiement sans contact dans les réglages de la carte.	First turn on contactless payment in the card settings.	فعّل أولًا الدفع اللاتلامسي في إعدادات البطاقة.
+Confirmer le paiement	Confirm payment	تأكيد الدفع
+Paiement de {0} chez {1} avec la carte {2} {3}.	Payment of {0} at {1} with the {2} card {3}.	دفع {0} لدى {1} ببطاقة {2} {3}.
+Paiement en ligne.	Online payment.	دفع عبر الإنترنت.
+Paiement en magasin (sans contact).	In-store payment (contactless).	دفع في المتجر (بدون تلامس).
+Payer {0}	Pay {0}	ادفع {0}
+Paiement de {0} accepté	Payment of {0} accepted	تم قبول دفع {0}
+Pour voir le numéro complet et le CVV, utilisez « Afficher les détails ».	To see the full number and the CVV, use “Show details”.	لرؤية الرقم الكامل ورمز CVV، استخدم «إظهار التفاصيل».
+{0} utilisés sur {1}	{0} used of {1}	{0} مستخدمة من {1}
+Déjà payé ce mois-ci : {0}	Already paid this month: {0}	المدفوع هذا الشهر: {0}
+Faites glisser le curseur ou tapez le montant exact.	Drag the slider or type the exact amount.	اسحب المؤشر أو اكتب المبلغ بالضبط.
+Entre {0} et {1}.	Between {0} and {1}.	بين {0} و{1}.
+Carte bloquée : paiement refusé.	Card blocked: payment declined.	البطاقة محظورة: تم رفض الدفع.
+Cette carte ne peut pas payer.	This card cannot pay.	لا يمكن الدفع بهذه البطاقة.
+Carte expirée : paiement refusé.	Card expired: payment declined.	البطاقة منتهية الصلاحية: تم رفض الدفع.
+Les paiements en ligne sont désactivés pour cette carte (Réglages de la carte).	Online payments are turned off for this card (Card settings).	الدفع عبر الإنترنت معطل لهذه البطاقة (إعدادات البطاقة).
+Le paiement sans contact est désactivé pour cette carte (Réglages de la carte).	Contactless payment is turned off for this card (Card settings).	الدفع اللاتلامسي معطل لهذه البطاقة (إعدادات البطاقة).
+Plafond de paiement mensuel atteint : il reste {0} ce mois-ci.	Monthly payment limit reached: {0} left this month.	تم بلوغ سقف الدفع الشهري: يتبقى {0} هذا الشهر.
+Numéro de carte indisponible.	Card number unavailable.	رقم البطاقة غير متوفر.
+Mizan	Mizan	ميزان
+Parler à Mizan	Talk to Mizan	تحدّث مع ميزان
+Votre conseiller virtuel	Your virtual advisor	مستشارك الافتراضي
+Votre assistant de travail	Your work assistant	مساعدك في العمل
+# Version web (téléphone)
+Activés	On	مفعّلة
+Désactivés	Off	معطّلة
+Annulée	Cancelled	أُلغيت
+Confirmée	Confirmed	تم التأكيد
+Au moins 8 caractères, avec des lettres et des chiffres.	At least 8 characters, with letters and digits.	8 أحرف على الأقل، تتضمن حروفًا وأرقامًا.
+Aucune opération pour le moment.	No transactions yet.	لا توجد عمليات حتى الآن.
+Auto	Auto	تلقائي
+Bloquer la carte ?	Block this card?	حظر البطاقة؟
+Carte	Card	بطاقة
+Carte {0} demandée	{0} card requested	تم طلب بطاقة {0}
+Carte {0} · maximum de la gamme	{0} card · range maximum	بطاقة {0} · الحد الأقصى للفئة
+Change	Exchange	صرف
+Change de {0} en {1}, au cours de la banque.	Exchange {0} into {1}, at the bank's rate.	صرف {0} إلى {1} بسعر البنك.
+Change effectué	Exchange done	تم الصرف
+Choisissez une gamme. Votre conseiller valide la demande.	Choose a range. Your advisor approves the request.	اختر فئة. يوافق مستشارك على الطلب.
+Client depuis le	Customer since	عميل منذ
+Compte du bénéficiaire	Beneficiary account	حساب المستفيد
+Connexion impossible. Vérifiez que vous êtes sur le même réseau que le serveur.	Cannot connect. Check that you are on the same network as the server.	تعذّر الاتصال. تحقق من أنك على نفس الشبكة مع الخادم.
+Copie impossible sur cet appareil.	Copying is not possible on this device.	النسخ غير ممكن على هذا الجهاز.
+Cotisation annuelle : {0}, débitée à l’émission de la carte. Votre conseiller valide la demande.	Annual fee: {0}, charged when the card is issued. Your advisor approves the request.	الرسوم السنوية: {0}، تُخصم عند إصدار البطاقة. يوافق مستشارك على الطلب.
+Demande de carte envoyée	Card request sent	تم إرسال طلب البطاقة
+Demande du {0} : votre conseiller doit la valider.	Requested on {0}: your advisor must approve it.	طلب بتاريخ {0}: يجب أن يوافق عليه مستشارك.
+Demande envoyée	Request sent	تم إرسال الطلب
+Demander la carte {0} ?	Request the {0} card?	طلب بطاقة {0}؟
+Demandez une carte bancaire : votre conseiller valide la demande.	Request a bank card: your advisor approves the request.	اطلب بطاقة بنكية: يوافق مستشارك على الطلب.
+En cas de perte ou de vol : la carte est annulée définitivement. Vous pourrez en demander une nouvelle.	If lost or stolen: the card is cancelled for good. You can request a new one.	في حالة الضياع أو السرقة: تُلغى البطاقة نهائيًا. يمكنك طلب بطاقة جديدة.
+Envoyer	Send	إرسال
+Facultatif	Optional	اختياري
+Faire opposition ?	Report the card lost or stolen?	الإبلاغ عن ضياع البطاقة أو سرقتها؟
+Financement Qard Hassan de {0} sur {1} mois, sans intérêts.	Qard Hassan financing of {0} over {1} months, interest-free.	تمويل قرض حسن بقيمة {0} على {1} شهرًا، بدون فوائد.
+Hier	Yesterday	أمس
+L'historique de toutes vos opérations.	The history of all your transactions.	سجل جميع عملياتك.
+Le numéro complet, la date de validité et le CVV de votre carte. Ils seront masqués automatiquement après une minute.	Your card's full number, expiry date and CVV. They are hidden again automatically after one minute.	الرقم الكامل لبطاقتك وتاريخ صلاحيتها ورمز CVV. تُخفى تلقائيًا بعد دقيقة.
+Le serveur bancaire est injoignable. Réessayez dans un instant.	The bank server cannot be reached. Try again in a moment.	تعذّر الوصول إلى خادم البنك. أعد المحاولة بعد قليل.
+Les deux mots de passe ne correspondent pas.	The two passwords do not match.	كلمتا المرور غير متطابقتين.
+Les paiements et retraits seront refusés jusqu’à ce que vous la débloquiez. Vous pouvez la débloquer à tout moment.	Payments and withdrawals will be declined until you unblock it. You can unblock it at any time.	سيتم رفض المدفوعات والسحوبات حتى تلغي الحظر. يمكنك إلغاء الحظر في أي وقت.
+Mensualité : {0}	Monthly payment: {0}	القسط الشهري: {0}
+Mes coordonnées	My details	بياناتي
+Mes crédits	My loans	قروضي
+Modifier mes coordonnées	Edit my details	تعديل بياناتي
+Numéro copié	Number copied	تم نسخ الرقم
+Opposition enregistrée	Card reported	تم تسجيل الإبلاغ
+Paiements par mois	Payments per month	المدفوعات شهريًا
+Plafonds enregistrés	Limits saved	تم حفظ الحدود
+Plus	More	المزيد
+Retour	Back	رجوع
+Retrait de {0} : au-delà de {1}, votre conseiller doit valider la demande.	Withdrawal of {0}: above {1}, your advisor must approve the request.	سحب {0}: فوق {1} يجب أن يوافق مستشارك على الطلب.
+Retrait de {0} de votre compte.	Withdraw {0} from your account.	سحب {0} من حسابك.
+Retrait effectué	Withdrawal done	تم السحب
+Retraits par mois	Withdrawals per month	السحوبات شهريًا
+Sans contact	Contactless	بدون تلامس
+Solde disponible : {0}	Available balance: {0}	الرصيد المتاح: {0}
+Thème	Theme	المظهر
+Touchez une carte pour voir son numéro.	Tap a card to see its number.	المس بطاقة لرؤية رقمها.
+Versement de {0} sur votre compte.	Deposit {0} into your account.	إيداع {0} في حسابك.
+Versement effectué	Deposit done	تم الإيداع
+Virement de {0} vers {1} ({2}).	Transfer {0} to {1} ({2}).	تحويل {0} إلى {1} ({2}).
+Virement envoyé	Transfer sent	تم إرسال التحويل
+Votre compte est bloqué par la banque.	Your account is blocked by the bank.	حسابك محظور من طرف البنك.
+Votre conseiller va examiner votre demande de retrait.	Your advisor will review your withdrawal request.	سيراجع مستشارك طلب السحب.
+Votre conseiller vous répond ici.	Your advisor answers you here.	يجيبك مستشارك هنا.
+Votre message…	Your message…	رسالتك…
+Votre mot de passe provisoire doit être remplacé avant de continuer.	Your temporary password must be replaced before you continue.	يجب استبدال كلمة المرور المؤقتة قبل المتابعة.
+Vous n'avez pas encore de carte.	You don't have a card yet.	ليست لديك بطاقة بعد.
+mois	month	شهر
+par la banque	by the bank	من طرف البنك
+{0} / an · paiements jusqu’à {1}	{0} / year · payments up to {1}	{0} / سنة · مدفوعات حتى {1}
+{0} envoyés à {1}	{0} sent to {1}	تم إرسال {0} إلى {1}
+{0} mois	{0} months	{0} شهرًا
+{0} versés sur votre compte.	{0} paid into your account.	تم إيداع {0} في حسابك.
+{0} · compte {1}	{0} · account {1}	{0} · الحساب {1}
+{0}/{1} échéances payées · capital restant dû {2}	{0}/{1} instalments paid · {2} principal left	{0}/{1} أقساط مدفوعة · المتبقي {2}
+Écrivez à votre conseiller : il vous répond ici.	Write to your advisor: they answer you here.	اكتب إلى مستشارك: يجيبك هنا.
+Éligible.	Eligible.	مؤهل.
+Masquer	Hide	إخفاء
+Version web (téléphone)	Web version (phone)	نسخة الويب (الهاتف)
+Même Wi-Fi	Same Wi-Fi	نفس شبكة Wi-Fi
+Depuis Internet	From the Internet	عبر الإنترنت
+Désactivé	Off	معطّل
+Connexion à Cloudflare…	Connecting to Cloudflare…	جارٍ الاتصال بـ Cloudflare…
+Adresse copiée	Address copied	تم نسخ العنوان
+Installez cloudflared : brew install cloudflared	Install cloudflared: brew install cloudflared	ثبّت cloudflared: brew install cloudflared
+Le lien public passe par un tunnel Cloudflare gratuit et change à chaque démarrage. Si le téléphone ne trouve pas l'adresse, patientez une minute. Sur un iPhone avec le même compte Apple, « Copier » permet de le coller directement dans Safari.	The public link goes through a free Cloudflare tunnel and changes at every start. If the phone can't find the address, wait a minute. On an iPhone signed in to the same Apple account, "Copy" lets you paste it straight into Safari.	يمر الرابط العام عبر نفق Cloudflare مجاني ويتغير عند كل تشغيل. إذا لم يجد الهاتف العنوان، انتظر دقيقة. على iPhone بنفس حساب Apple، يتيح «نسخ» لصقه مباشرة في Safari.
+Le tunnel n'a pas pu démarrer (connexion Internet ?).	The tunnel could not start (Internet connection?).	تعذّر تشغيل النفق (الاتصال بالإنترنت؟).
+Navigation	Navigation	التنقل
+Compte mémorisé	Saved account	حساب محفوظ
+Changer de compte	Switch account	تغيير الحساب
+Afficher le mot de passe	Show password	إظهار كلمة المرور
+Majuscules activées	Caps Lock is on	زر الأحرف الكبيرة مفعّل
+La banque dans votre poche	Your bank in your pocket	بنكك في جيبك
+Connexion	Sign in	تسجيل الدخول
+Entrez votre mot de passe pour continuer.	Enter your password to continue.	أدخل كلمة المرور للمتابعة.
+Pas encore client ?	Not a customer yet?	لست زبوناً بعد؟
+Connexion chiffrée · vos données restent à la banque	Encrypted connection · your data stays at the bank	اتصال مشفّر · بياناتك تبقى لدى البنك
+(immédiatement)	(right away)	(فوراً)
+Annuler le virement	Cancel the transfer	إلغاء التحويل
+Aucun bénéficiaire enregistré.	No saved beneficiaries.	لا يوجد مستفيدون مسجّلون.
+Aucun virement permanent.	No standing orders.	لا توجد تحويلات دائمة.
+Bonjour {0} ! Voici votre banque en quelques secondes.	Hello {0}! Here is your bank in a few seconds.	مرحباً {0}! إليك بنكك في بضع ثوانٍ.
+Bénéficiaire supprimé	Beneficiary removed	تم حذف المستفيد
+C'est parti	Let's go	لنبدأ
+Le relevé PDF est rédigé en français.	The PDF statement is written in French.	كشف الحساب PDF محرَّر باللغة الفرنسية.
+Ne communiquez jamais votre mot de passe. UstoPay ne vous le demandera jamais par message ou par téléphone.	Never share your password. UstoPay will never ask for it by message or phone.	لا تشارك كلمة المرور أبداً. لن يطلبها منك UstoPay أبداً عبر رسالة أو هاتف.
+Passer	Skip	تخطٍّ
+Plus aucun virement ne partira vers {0}.	No more transfers will be sent to {0}.	لن يُرسل أي تحويل آخر إلى {0}.
+Première exécution : {0}	First run: {0}	أول تنفيذ: {0}
+Relevé PDF prêt	PDF statement ready	كشف الحساب PDF جاهز
+Relevé PDF, bénéficiaires, virements permanents, messagerie avec votre conseiller, crédit et profil.	PDF statement, beneficiaries, standing orders, messages with your adviser, credit and profile.	كشف PDF، المستفيدون، التحويلات الدائمة، المراسلة مع مستشارك، القروض والملف الشخصي.
+Supprimer ce bénéficiaire ?	Remove this beneficiary?	حذف هذا المستفيد؟
+Télécharger	Download	تنزيل
+Télécharger le relevé PDF	Download PDF statement	تنزيل كشف الحساب PDF
+Un relevé officiel avec le détail des opérations, à enregistrer ou à partager.	An official statement with every transaction, to save or share.	كشف رسمي بتفاصيل العمليات، للحفظ أو المشاركة.
+Un virement permanent part automatiquement chaque mois, à la même date. Vous pouvez l’annuler à tout moment.	A standing order is sent automatically every month on the same date. You can cancel it at any time.	يُرسل التحويل الدائم تلقائياً كل شهر في التاريخ نفسه. يمكنك إلغاؤه في أي وقت.
+Virements, versements, retraits et change de devises. Chaque opération est confirmée par votre mot de passe.	Transfers, deposits, withdrawals and currency exchange. Every operation is confirmed with your password.	التحويلات والإيداعات والسحوبات وصرف العملات. كل عملية تُؤكَّد بكلمة المرور.
+Vos cartes bancaires : touchez une carte pour la retourner, voir ses numéros, la bloquer ou régler ses plafonds.	Your bank cards: tap a card to flip it, see its numbers, block it or set its limits.	بطاقاتك البنكية: المس البطاقة لقلبها أو رؤية أرقامها أو حظرها أو ضبط حدودها.
+Vos destinataires habituels et vos virements automatiques.	Your usual recipients and automatic transfers.	المستفيدون المعتادون وتحويلاتك التلقائية.
+Votre assistant : touchez le bouton rond pour lui poser une question ou lui demander une opération.	Your assistant: tap the round button to ask a question or request an operation.	مساعدك: المس الزر الدائري لطرح سؤال أو طلب عملية.
+Votre solde en dinars, euros et dollars, les raccourcis et vos dernières opérations.	Your balance in dinars, euros and dollars, shortcuts and your latest transactions.	رصيدك بالدينار واليورو والدولار، والاختصارات وآخر عملياتك.
+{0} chaque mois vers {1} ({2}).	{0} every month to {1} ({2}).	{0} كل شهر إلى {1} ({2}).
+{0} chaque mois · prochain le {1}	{0} every month · next on {1}	{0} كل شهر · التالي في {1}
+{0} ne sera plus proposé dans vos virements.	{0} will no longer be suggested for transfers.	لن يُقترح {0} بعد الآن في تحويلاتك.
+{0} sur {1} effectués	{0} of {1} done	{0} من {1} منفّذة
+Adresse fixe	Fixed address	عنوان ثابت
+Lien temporaire	Temporary link	رابط مؤقت
+Désactivée	Off	متوقف
+Ouvrir le lien	Open link	فتح الرابط
+Installez Tailscale : brew install tailscale	Install Tailscale: brew install tailscale	ثبّت Tailscale: brew install tailscale
+Démarrage de Tailscale…	Starting Tailscale…	جارٍ تشغيل Tailscale…
+Connexion à Tailscale…	Connecting to Tailscale…	جارٍ الاتصال بـ Tailscale…
+Ouverture de l'adresse fixe…	Opening the fixed address…	جارٍ فتح العنوان الثابت…
+Connectez ce serveur à votre compte Tailscale	Connect this server to your Tailscale account	اربط هذا الخادم بحساب Tailscale
+Activez Funnel sur votre compte Tailscale (une seule fois)	Enable Funnel on your Tailscale account (once)	فعّل Funnel في حساب Tailscale (مرة واحدة)
+L'adresse fixe (Tailscale Funnel, gratuit) ne change jamais : ajoutez-la une fois à l'écran d'accueil du téléphone. Le lien temporaire (Cloudflare, sans compte) change à chaque démarrage : c'est la solution de secours. Si le téléphone ne trouve pas l'adresse, patientez une minute.	The fixed address (Tailscale Funnel, free) never changes: add it once to the phone's Home Screen. The temporary link (Cloudflare, no account) changes at every start: it is the backup. If the phone can't find the address, wait a minute.	العنوان الثابت (Tailscale Funnel، مجاني) لا يتغير أبداً: أضفه مرة واحدة إلى الشاشة الرئيسية للهاتف. الرابط المؤقت (Cloudflare، بدون حساب) يتغير عند كل تشغيل: إنه الحل الاحتياطي. إذا لم يجد الهاتف العنوان، انتظر دقيقة.
+Activer	Turn on	تفعيل
+Activer {0}	Turn on {0}	تفعيل {0}
+Activer {0} ?	Turn on {0}?	تفعيل {0}؟
+Activée sur ce téléphone	On for this phone	مفعّل على هذا الهاتف
+Confirmez avec votre mot de passe pour autoriser ce téléphone.	Confirm with your password to authorise this phone.	أكّد بكلمة المرور للسماح لهذا الهاتف.
+Connectez-vous sans mot de passe	Sign in without a password	سجّل الدخول دون كلمة مرور
+Connexion avec {0}	Sign in with {0}	الدخول بـ {0}
+Disponible sur l'adresse fixe du serveur (https://…ts.net).	Available on the server's fixed address (https://…ts.net).	متاح على العنوان الثابت للخادم (https://…ts.net).
+Désactiver	Turn off	إيقاف
+Désactiver {0} ?	Turn off {0}?	إيقاف {0}؟
+Empreinte digitale	Fingerprint	البصمة
+La prochaine fois, connectez-vous en un regard avec {0}, sans taper votre mot de passe.	Next time, sign in at a glance with {0}, without typing your password.	في المرة القادمة، سجّل الدخول بنظرة مع {0} دون كتابة كلمة المرور.
+Navigateur	Browser	متصفح
+Presque terminé	Almost done	اقتربنا من الانتهاء
+Se connecter avec {0}	Sign in with {0}	تسجيل الدخول بـ {0}
+Touchez le bouton, puis regardez votre téléphone : {0} crée une clé qui reste dans ce téléphone.	Tap the button, then look at your phone: {0} creates a key that stays on this phone.	المس الزر ثم انظر إلى هاتفك: ينشئ {0} مفتاحاً يبقى في هذا الهاتف.
+Vous vous connecterez avec votre mot de passe, sur tous vos appareils.	You will sign in with your password on all your devices.	ستسجّل الدخول بكلمة المرور على جميع أجهزتك.
+ou avec votre mot de passe	or with your password	أو بكلمة المرور
+{0} activé	{0} turned on	تم تفعيل {0}
+{0} annulé.	{0} cancelled.	تم إلغاء {0}.
+{0} désactivé	{0} turned off	تم إيقاف {0}
+À la prochaine connexion, touchez « Se connecter avec {0} ».	Next time, tap “Sign in with {0}”.	في المرة القادمة، المس «تسجيل الدخول بـ {0}».
+Données Face ID invalides.	Invalid Face ID data.	بيانات Face ID غير صالحة.
+Données Face ID invalides (clé absente).	Invalid Face ID data (missing key).	بيانات Face ID غير صالحة (المفتاح مفقود).
+Signature Face ID invalide.	Invalid Face ID signature.	توقيع Face ID غير صالح.
+Cette clé Face ID a été créée pour une autre adresse.	This Face ID key was created for another address.	أُنشئ مفتاح Face ID هذا لعنوان آخر.
+Face ID n'a pas été vérifié.	Face ID was not verified.	لم يتم التحقق من Face ID.
+Adresse invalide.	Invalid address.	عنوان غير صالح.
+Clé Face ID invalide.	Invalid Face ID key.	مفتاح Face ID غير صالح.
+Type de clé Face ID non pris en charge.	Unsupported Face ID key type.	نوع مفتاح Face ID غير مدعوم.
+Demande Face ID expirée, réessayez.	Face ID request expired, try again.	انتهت صلاحية طلب Face ID، حاول مجدداً.
+Demande Face ID d'une autre adresse refusée.	Face ID request from another address refused.	تم رفض طلب Face ID من عنوان آخر.
+Face ID n'est plus activé pour ce compte. Connectez-vous avec votre mot de passe.	Face ID is no longer on for this account. Sign in with your password.	لم يعد Face ID مفعّلاً لهذا الحساب. سجّل الدخول بكلمة المرور.
+Connexion impossible : utilisez votre mot de passe.	Cannot sign in: use your password.	تعذّر الدخول: استخدم كلمة المرور.
+Clé Face ID refusée. Connectez-vous avec votre mot de passe.	Face ID key refused. Sign in with your password.	تم رفض مفتاح Face ID. سجّل الدخول بكلمة المرور.
+Réinitialiser le mot de passe	Reset password	إعادة تعيين كلمة المرور
+Réinitialiser	Reset	إعادة تعيين
+Mot de passe réinitialisé	Password reset	تمت إعادة تعيين كلمة المرور
+Un nouveau mot de passe provisoire sera généré pour {0}. L'ancien ne fonctionnera plus, le client sera déconnecté partout et son Face ID retiré. Il choisira un nouveau mot de passe à sa prochaine connexion.	A new temporary password will be generated for {0}. The old one will stop working, the client will be signed out everywhere and their Face ID removed. They will choose a new password at their next login.	ستُنشأ كلمة مرور مؤقتة جديدة لـ {0}. لن تعمل القديمة بعد الآن، وسيُسجَّل خروج العميل من كل الأجهزة ويُزال Face ID الخاص به. سيختار كلمة مرور جديدة عند تسجيل دخوله التالي.
+Remettez ce mot de passe provisoire à {0}. Il devra le changer à sa prochaine connexion.	Give this temporary password to {0}. They must change it at their next login.	سلّم كلمة المرور المؤقتة هذه إلى {0}. يجب عليه تغييرها عند تسجيل دخوله التالي.
+Demander le versement	Request deposit	طلب إيداع
+Demande de versement	Deposit request	طلب إيداع
+Remettez l'argent au guichet : votre compte sera crédité dès que votre conseiller l'aura reçu.	Hand the cash in at the counter: your account will be credited as soon as your advisor has received it.	سلّم المبلغ في الشباك: سيُضاف إلى حسابك فور استلام مستشارك له.
+Versement de {0} : remettez cette somme au guichet, votre compte sera crédité dès que votre conseiller l’aura reçue.	Deposit of {0}: hand this amount in at the counter, your account will be credited as soon as your advisor has received it.	إيداع {0}: سلّم هذا المبلغ في الشباك، وسيُضاف إلى حسابك فور استلام مستشارك له.
+Remettez {0} au guichet.	Hand {0} in at the counter.	سلّم {0} في الشباك.
+Votre compte sera crédité dès réception, vous serez prévenu.	Your account will be credited on receipt; you'll be notified.	سيُضاف المبلغ إلى حسابك عند الاستلام، وستتلقى إشعارًا.
+Demande de versement envoyée : remettez l'argent au guichet	Deposit request sent: hand the cash in at the counter	أُرسل طلب الإيداع: سلّم المبلغ في الشباك
+Annoncez un versement au guichet ou retirez de l'argent de votre compte.	Announce a counter deposit or withdraw money from your account.	أعلن عن إيداع في الشباك أو اسحب المال من حسابك.
+Demandes soumises à validation	Requests awaiting approval	طلبات بانتظار الموافقة
+Versement · 	Deposit · 	إيداع · 
+Retrait · 	Withdrawal · 	سحب · 
+Guichet à valider	Counter approvals	عمليات الشباك للموافقة
+Versements et retraits importants	Deposits and large withdrawals	الإيداعات والسحوبات الكبيرة
+Argent reçu	Cash received	تم استلام المبلغ
+Validez quand le client vous a remis l'argent.	Approve once the client has handed you the cash.	وافق بعد أن يسلّمك العميل المبلغ.
+Valider le versement	Approve deposit	الموافقة على الإيداع
+Refuser le versement	Reject deposit	رفض الإيداع
+Versement validé	Deposit approved	تمت الموافقة على الإيداع
+Versement refusé	Deposit rejected	تم رفض الإيداع
+Versement à valider	Deposit to approve	إيداع بانتظار الموافقة
